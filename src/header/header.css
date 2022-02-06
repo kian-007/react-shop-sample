@@ -1,0 +1,13 @@
+.header {
+    margin: -7px auto;
+    width: 90%;
+    border-top: 2px solid #aaa;
+    border-bottom: 1px solid #ccc;
+    background-color: #eee;
+    padding-bottom: 10px;
+}
+
+.header h3 {
+    margin-left: 60px;
+    color: #333;
+}

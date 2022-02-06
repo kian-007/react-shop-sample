@@ -1,0 +1,43 @@
+[{
+        "id": "1",
+        "name": "Mirror",
+        "image": "../images/bags1.jpg",
+        "price": 20
+    },
+    {
+        "id": "2",
+        "name": "Bag",
+        "image": "../images/bags2.jpg",
+        "price": 45
+    },
+    {
+        "id": "3",
+        "name": "Brush",
+        "image": "../images/mirror1.jpg",
+        "price": 250
+    },
+    {
+        "id": "4",
+        "name": "cream",
+        "image": "../images/brushes.jpg",
+        "price": 25
+    },
+    {
+        "id": "5",
+        "name": "lipgloss",
+        "image": "../images/abag2.jpg",
+        "price": 35
+    },
+    {
+        "id": "6",
+        "name": "Shoes",
+        "image": "../images/abag3.jpg",
+        "price": 25
+    },
+    {
+        "id": "7",
+        "name": "Coat",
+        "image": "../images/abag1.jpg",
+        "price": 25
+    }
+]

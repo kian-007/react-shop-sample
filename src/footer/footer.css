@@ -1,0 +1,10 @@
+.footer {
+    border-top: 1px solid #aaa;
+    border-bottom: 1px solid #aaa;
+    background-color: #ccc;
+    width: 90%;
+    margin: auto;
+    margin-bottom: 0;
+    clear: both;
+    height: 5%;
+}

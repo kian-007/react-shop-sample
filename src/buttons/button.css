@@ -1,0 +1,11 @@
+.mybutton {
+    background-color: #77afff;
+    color: #fff;
+    border: 1px solid #eee;
+    padding: 10px;
+}
+
+.mybutton:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}

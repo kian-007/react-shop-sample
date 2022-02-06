@@ -1,0 +1,44 @@
+.App {
+    text-align: left;
+    padding: 20px;
+    width: 90%;
+    margin: 0 auto;
+    min-height: 400px;
+}
+
+.heading1 {
+    font-size: 22px;
+}
+
+p {
+    font-size: 13px;
+}
+
+.content {
+    width: 90%;
+    margin: 0 auto;
+    min-height: 500px;
+}
+
+.products {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    padding: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.products li {
+    margin: 10px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    /* border: 1px solid #aaa; */
+}
+
+.products li:hover {
+    color: #0077ff;
+    box-shadow: 7px 3px 25px rgba(100, 100, 100, 0.9), inset -10px -13px 25px rgba(150, 150, 150, 0.7);
+}
