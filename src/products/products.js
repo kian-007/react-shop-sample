@@ -1,20 +1,16 @@
 import React from 'react';
-import Button from '../buttons/button';
-import PRODUCTS from '../App/PRODUCTS.json'
+import ProductItems from '../productItems/productItems';
+import './products.css';
 
-const Products = () => (
-    <ul className="products">
-        {PRODUCTS.map((item) => (
-            <li>
-                <h4>{item.name}</h4>
-                <img src={item.image} />
-                <span>{item.price}</span>
-                <Button>
-                    Add to cart
-                </Button>
-            </li>
-        ))}
-    </ul>
-)
+const Products = ({data}) => {   //be 2 ravesh mishe props ro ferestad..... 1- {data}  2-props.data
+    // console.log(props)
+    return (
+        <ul className="products">
+            {data.map((item) => (
+                <ProductItems item={item} />
+            ))}
+        </ul>
+    )
+}
 
 export default Products
