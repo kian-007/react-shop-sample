@@ -45,6 +45,6 @@ p {
 
 @media only screen and (max-width: 450px) {
     .products li {
-        width: 75px;
+        width: 90px;
     }
 }
