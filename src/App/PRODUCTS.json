@@ -25,19 +25,19 @@
     {
         "id": "5",
         "name": "lipgloss",
-        "image": "../images/abag2.jpg",
+        "image": "../images/bags1.jpg",
         "price": 35
     },
     {
         "id": "6",
         "name": "Shoes",
-        "image": "../images/abag3.jpg",
+        "image": "../images/brushes.jpg",
         "price": 25
     },
     {
         "id": "7",
         "name": "Coat",
-        "image": "../images/abag1.jpg",
+        "image": "../images/bags2.jpg",
         "price": 25
     }
 ]
