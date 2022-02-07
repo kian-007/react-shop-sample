@@ -1,7 +1,7 @@
 import React from 'react';
 import './button.css'
 
-const Button = (props)=> (
-    <button className="mybutton">{props.children}</button>
+const Button = ({children})=> (
+    <button className="mybutton">{children}</button>
 )
 export default Button

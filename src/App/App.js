@@ -1,18 +1,27 @@
 import React from 'react';
-import './App.css';
-import Header from '../header/header';
-import Footer from '../footer/footer';
-import Products from '../products/products';
-import PRODUCTS from './PRODUCTS.json' 
+import './App.css'; 
+import Home from '../pages/home';
+import About from '../pages/about';
+import Contact from '../pages/contact';
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+} from 'react-router-dom';
+
 
 function App() {
   // console.log("PRODUCTS", PRODUCTS);
   return (
-    <div className="App">
-      <Header />
-        <Products data={PRODUCTS} />
-      <Footer />
-    </div>
+    <Router>
+      <div className="App">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About/>} />
+          <Route path="/contact" element={<Contact/>} />
+        </Routes>
+      </div>
+    </Router>    
   );
 }
 
