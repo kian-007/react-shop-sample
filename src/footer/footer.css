@@ -8,3 +8,7 @@
     clear: both;
     height: 5%;
 }
+
+.footer span {
+    margin-left: 20px;
+}

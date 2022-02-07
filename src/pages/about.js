@@ -2,7 +2,7 @@ import React from 'react';
 
 
 const About =()=>(
-    <div>
+    <div className="about">
         About us
     </div>
 )

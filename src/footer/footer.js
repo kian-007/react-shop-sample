@@ -3,7 +3,7 @@ import './footer.css';
 
 const Footer = ()=>(
     <div className="footer">
-        Developed By Kian
+        <span>Developed By Kian</span>
     </div>
 )
 
