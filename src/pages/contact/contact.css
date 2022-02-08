@@ -25,9 +25,3 @@ input:hover,
 textarea:hover {
     border: 3px solid #3da;
 }
-
-@media only screen and (max-width: 450px) {
-    .formControl {
-        width: 90%;
-    }
-}
