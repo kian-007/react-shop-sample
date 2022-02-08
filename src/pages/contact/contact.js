@@ -1,34 +1,62 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Button from '../../buttons/button';
 import './contact.css';
 
 
 
 const Contact = () => {
+    const [subject, setSubject] = useState('')
+    const [email, setEmail] = useState('')
+    const [description, setDescription] = useState('')
+    const[errors, setErrors] = useState({})
 
-    const handleChangeInputText =(event)=> {
-        console.log("event", event.target.value);
+    const handleChangeInputSubject = (event) => {
+        setSubject(event.target.value);
     }
-    const handleChangeInputEmail =(event)=> {
-        console.log("event", event.target.value);
+
+    const validateEmail = (email) => {
+        return String(email)
+          .toLowerCase()
+          .match(
+            /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+          );
+      };
+
+    const handleChangeInputEmail = (event) => {
+        if (validateEmail(event.target.value)){
+            setErrors({
+                ...errors,
+                email: null,
+            })
+            setEmail(event.target.value);
+        }else{
+            setErrors({
+                ...errors,
+                email: 'Email is not valid'
+            })
+        }
     }
-    const handleChangeTextarea =(event)=> {
-        console.log("event", event.target.value);
+    const handleChangeTextArea = (event) => {
+        setDescription(event.target.value);
     }
-    const handleSubmit =()=> {
-        console.log("Submitted")
+    const handleSubmit = () => {
+        console.log("subject", subject)
+        console.log("email", email)
+        console.log("description", description)
     }
 
     return (
         <div className="contact">
             <div className="formControl">
-                <input onChange={handleChangeInputText} type="text" placeholder="Subject" />
+                <input onChange={handleChangeInputSubject} type="text" placeholder="Subject" />
             </div>
             <div className="formControl">
                 <input onChange={handleChangeInputEmail} type="email" placeholder="Email" />
+                <br/>
+                {errors.email&&<span>{errors.email}</span>}
             </div>
             <div className="formControl">
-                <textarea onChange={handleChangeTextarea} placeholder="Your Request here">
+                <textarea onChange={handleChangeTextArea} placeholder="Your Request here">
                 </textarea>
             </div>
             <div className="formControl">
