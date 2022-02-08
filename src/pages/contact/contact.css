@@ -28,6 +28,6 @@ textarea:hover {
 
 @media only screen and (max-width: 450px) {
     .formControl {
-        width: 90%;
+        width: 95%;
     }
 }
