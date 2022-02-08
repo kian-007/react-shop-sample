@@ -1,9 +1,9 @@
 import React from 'react';
 import './App.css'; 
 import Layout from '../layout/layout';
-import Home from '../pages/home';
-import About from '../pages/about';
-import Contact from '../pages/contact';
+import Home from '../pages/home/home';
+import About from '../pages/about/about';
+import Contact from '../pages/contact/contact';
 import {
   BrowserRouter as Router,
   Routes,
@@ -19,6 +19,7 @@ function App() {
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="*" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
           </Routes>
