@@ -9,8 +9,10 @@ const Blog = () => {
     const [loading, setLoading] = useState(false)
     const handleLoadPosts = () => {
         setLoading(true);
-        setPosts(POSTS);
-        setLoading(false);
+        setTimeout(() =>{
+            setPosts(POSTS);
+            setLoading(false);
+        },1000)
     }
     return (
         <div className="blog">
