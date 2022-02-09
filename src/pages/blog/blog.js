@@ -1,24 +1,31 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import './blog.css';
-import POSTS from './POSTS.json';
-import Button from '../../buttons/button';
+// import Button from '../../buttons/button';
 
 
 const Blog = () => {
     const [posts, setPosts] = useState([])
     const [loading, setLoading] = useState(false)
-    const handleLoadPosts = () => {
+
+    const loadPosts = async () => {
         setLoading(true);
-        setTimeout(() =>{
-            setPosts(POSTS);
-            setLoading(false);
-        },1000)
+        const responsePosts = await fetch('https://run.mocky.io/v3/2b3ffce3-1202-487c-ab84-1d10388fa688')
+        const posts = await responsePosts.json()
+        setPosts(posts);
+        setLoading(false);
     }
+
+    useEffect(()=>{
+        loadPosts();
+    }, [])
+
     return (
         <div className="blog">
-            <Button handleClick={handleLoadPosts}>
+            {/* <Button handleClick={handleLoadPosts}>
                 {loading? 'Loading': 'Load Posts into State'}
-            </Button>
+            </Button> */}
+            
+            {loading && <div>Loading</div>}
             {posts.length === 0 && <div>No Posts!</div>}
             {posts.length > 0 &&(
             <ul>
