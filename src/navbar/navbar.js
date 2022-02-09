@@ -5,8 +5,13 @@ import {Link} from 'react-router-dom';
 const Navbar = ()=>(
     <ul className="navbar">
         <li>
-            <Link to="/Shop">
+            <Link to="/shop">
                 <button>Shop</button>
+            </Link>
+        </li>
+        <li>
+            <Link to="/blog">
+                <button>Blog</button>
             </Link>
         </li>
         <li>

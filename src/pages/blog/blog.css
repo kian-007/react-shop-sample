@@ -1,0 +1,17 @@
+.blog {
+    margin: 10px 5%;
+}
+
+.blog ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.blog ul li {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 10px;
+}
