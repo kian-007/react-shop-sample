@@ -19,3 +19,18 @@
     background-color: #ddd;
     color: #444;
 }
+
+
+/* .navbar button:focus {
+    border-bottom: 2px solid #ddd;
+} */
+
+@media only screen and (max-width: 600px) {
+    .navbar li {
+        margin-left: -20px;
+        padding: -15px;
+    }
+    .navbar button {
+        font-size: 10px;
+    }
+}
