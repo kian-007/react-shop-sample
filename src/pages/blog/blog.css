@@ -10,7 +10,7 @@
 }
 
 .blog ul li {
-    max-width: 400px;
+    max-width: 385px;
     display: flex;
     flex-direction: column;
     margin: 0 10px;
