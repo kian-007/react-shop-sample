@@ -9,7 +9,7 @@ const Blog = () => {
 
     const loadPosts = async () => {
         setLoading(true);
-        const responsePosts = await fetch('https://run.mocky.io/v3/2b3ffce3-1202-487c-ab84-1d10388fa688')
+        const responsePosts = await fetch('https://run.mocky.io/v3/02ecf6d9-9fce-4c57-9562-b6fc88ef32ae')
         const posts = await responsePosts.json()
         setPosts(posts);
         setLoading(false);
@@ -32,7 +32,7 @@ const Blog = () => {
                 {posts.map((post) => (
                     <li>
                         <h3>{post.title}</h3>
-                        <p>
+                        <p className="blogContent">
                             {post.content}
                         </p>
                     </li>
