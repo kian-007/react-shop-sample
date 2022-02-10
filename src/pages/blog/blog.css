@@ -16,7 +16,8 @@
     margin: 0 10px;
 }
 
-.blogContent:hover {
+
+/* .blogContent:hover {
     box-shadow: 7px 3px 25px rgba(100, 100, 100, 0.9), inset -10px -13px 25px rgba(150, 150, 150, 0.7);
     cursor: read;
-}
+} */
