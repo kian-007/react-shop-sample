@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import Button from '../../buttons/button';
+import React, { useState, useRef, useEffect } from 'react';
+import Button from '../../components/buttons/button';
 import './contact.css';
 
 
@@ -9,6 +9,7 @@ const Contact = () => {
     const [email, setEmail] = useState('')
     const [description, setDescription] = useState('')
     const[errors, setErrors] = useState({})
+    const inputSubjectRef = useRef(null)
 
     const handleChangeInputSubject = (event) => {
         setSubject(event.target.value);
@@ -45,10 +46,14 @@ const Contact = () => {
         console.log("description", description)
     }
 
+    useEffect(() => {
+        inputSubjectRef.current.focus();
+    }, [])
+
     return (
         <div className="contact">
             <div className="formControl">
-                <input onChange={handleChangeInputSubject} type="text" placeholder="Subject" />
+                <input ref={inputSubjectRef} onChange={handleChangeInputSubject} type="text" placeholder="Subject" />
             </div>
             <div className="formControl">
                 <input onChange={handleChangeInputEmail} type="email" placeholder="Email" />

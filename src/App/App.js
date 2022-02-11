@@ -1,11 +1,11 @@
 import React from 'react';
 import './App.css';
-import Layout from '../layout/layout';
+import Layout from '../components/layout/layout';
 import Home from '../pages/home/home';
 import About from '../pages/about/about';
 import Contact from '../pages/contact/contact';
 import Blog from '../pages/blog/blog';
-import ThemeContextProvider from './contexts/themeContext';
+import ThemeContextProvider from '../contexts/themeContext';
 import {
   BrowserRouter as Router,
   Routes,

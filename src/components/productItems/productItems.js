@@ -1,5 +1,5 @@
 import React, {useContext} from 'react';
-import { ThemeContext } from '../App/contexts/themeContext';
+import { ThemeContext } from '../../contexts/themeContext';
 import Button from '../buttons/button';
 import Image from '../images/image.js';
 

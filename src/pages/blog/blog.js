@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import './blog.css';
-import Button from '../../buttons/button';
+import Button from '../../components/buttons/button';
 
 
 
