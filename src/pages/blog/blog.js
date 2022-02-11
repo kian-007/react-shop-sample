@@ -26,15 +26,15 @@ const Blog = () => {
         setPagesCount(calculatePagesCount());
     }, [posts])
 
-    const calculatePagesCount = () =>{
-        if(posts.length %3 > 0){
+    const calculatePagesCount = () => {
+        if (posts.length % 3 > 0) {
             return parseInt(posts.length / 3 + 1);
-        }else{
+        } else {
             return parseInt(posts.length / 3);
         }
     }
 
-    const handleClickOnPages = useCallback((activePageNumber) =>{
+    const handleClickOnPages = useCallback((activePageNumber) => {
         setActivePageNumber(activePageNumber);
     }, [])
 
@@ -50,7 +50,7 @@ const Blog = () => {
             {posts.length === 0 && <div>No Posts!</div>}
             {posts.length > 0 && (
                 <ul>
-                    {posts.slice((activePageNumber * 3)-3 , activePageNumber * 3).map((post) => (
+                    {posts.slice((activePageNumber * 3) - 3, activePageNumber * 3).map((post) => (
                         <li>
                             <h3>{post.title}</h3>
                             <p className="blogContent">
@@ -62,10 +62,10 @@ const Blog = () => {
             )}
             <div>
                 <ul className="pagination">
-                    {new Array(pagesCount).fill(0).map((item,index)=>(
-                        <li className={activePageNumber === index+1 ? 'active': ''}>
-                            <Button handleClick={()=>{handleClickOnPages(index+1)}}>
-                                {index+1}
+                    {new Array(pagesCount).fill(0).map((item, index) => (
+                        <li className={activePageNumber === index + 1 ? 'active' : ''}>
+                            <Button handleClick={() => { handleClickOnPages(index + 1) }}>
+                                {index + 1}
                             </Button>
                         </li>
                     ))}
