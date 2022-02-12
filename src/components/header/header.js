@@ -2,7 +2,7 @@ import React from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
-import { MdShoppingCart } from "react-icons/md";
+// import { MdShoppingCart } from "react-icons/md";
 
 
 const Header = () => {
@@ -37,6 +37,7 @@ const Header = () => {
             <div className="cart">
                 <h4>0</h4>
                 {/* <MdShoppingCart  /> */}
+                <img src="../../cart_icon.png" />
             </div>
             <h3>{title} '^_^'</h3>
         </div>
