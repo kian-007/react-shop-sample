@@ -36,12 +36,8 @@ const Header = () => {
             <Navbar />
             <div className="cart">
                 <h4>0</h4>
-<<<<<<< HEAD
                 {/* <MdShoppingCart  /> */}
                 <img src="../../cart_icon.png" />
-=======
-                Cart{/* <MdShoppingCart  /> */}
->>>>>>> 498015577df33620bc84a99e5cd2ce20904d0ed2
             </div>
             <h3>{title} '^_^'</h3>
         </div>
