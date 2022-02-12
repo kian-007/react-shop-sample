@@ -1,5 +1,5 @@
 import React from 'react';
 
-const Image = ({imageSrc})=> <img src={imageSrc} />
+const Image = ({imageSrc, myid})=> <img id={myid} src={imageSrc} />
 
 export default Image;
