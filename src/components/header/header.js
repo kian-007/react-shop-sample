@@ -2,7 +2,7 @@ import React from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
-// import { MdShoppingCart } from "react-icons/md";
+import { MdShoppingCart } from "react-icons/md";
 
 
 const Header = () => {
