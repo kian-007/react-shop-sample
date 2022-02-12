@@ -1,10 +1,13 @@
 .navbar {
     list-style-type: none;
+    display: inline;
+    width: 70%;
+    padding-inline-start: 20px;
 }
 
 .navbar li {
     display: inline;
-    padding-left: 15px;
+    padding-left: 10px;
 }
 
 .navbar button {

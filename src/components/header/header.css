@@ -8,6 +8,17 @@
 }
 
 .header h3 {
-    margin-left: 60px;
+    margin: 0 60px;
     color: #333;
+}
+
+.cart {
+    float: right;
+    width: 50px;
+    margin: 10px 13px;
+}
+
+.cart h4 {
+    display: inline;
+    margin-right: 3px;
 }

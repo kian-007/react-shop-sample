@@ -2,6 +2,8 @@ import React from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
+import { MdShoppingCart } from "react-icons/md";
+
 
 const Header = () => {
     // let location = useLocation();
@@ -28,9 +30,14 @@ const Header = () => {
             title = 'Shop'
             break;
     }
+
     return (
         <div className="header">
             <Navbar />
+            <div className="cart">
+                <h4>0</h4>
+                <MdShoppingCart className="iconCart" />
+            </div>
             <h3>{title} '^_^'</h3>
         </div>
     )
