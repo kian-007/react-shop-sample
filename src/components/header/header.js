@@ -37,7 +37,7 @@ const Header = () => {
             <div className="cart">
                 <h4>0</h4>
                 {/* <MdShoppingCart  /> */}
-                <img style={{width: '25px'}} src="../../cart_icon.png" />
+                <img style={{width: '25px'}} src="../../cart_icon.png" alt="cart_icon"/>
             </div>
             <h3>{title} '^_^'</h3>
         </div>
