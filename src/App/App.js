@@ -6,6 +6,7 @@ import About from '../pages/about/about';
 import Contact from '../pages/contact/contact';
 import Blog from '../pages/blog/blog';
 import ThemeContextProvider from '../contexts/themeContext';
+import SingleProduct from '../components/singleProduct/singleProduct';
 import {
   BrowserRouter as Router,
   Routes,
@@ -23,6 +24,7 @@ function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="*" element={<Home />} />
+              <Route path="/product/:id" element={<SingleProduct />} />
               <Route path="/blog" element={<Blog />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
