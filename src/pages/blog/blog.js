@@ -51,7 +51,7 @@ const Blog = () => {
             {posts.length > 0 && (
                 <ul>
                     {posts.slice((activePageNumber * 3) - 3, activePageNumber * 3).map((post) => (
-                        <li>
+                        <li className="blogItem"  key={`post-${post.id}`}>
                             <h3>{post.title}</h3>
                             <p className="blogContent">
                                 {post.content}

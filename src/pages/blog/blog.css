@@ -34,3 +34,16 @@
 .active button {
     background-color: #3fa;
 }
+
+.blog .blogItem {
+    animation: fadeIn 0.7s;
+}
+
+@keyframes fadeIn {
+    0% {
+        margin-left: -100%;
+    }
+    100% {
+        margin-left: 10px;
+    }
+}
