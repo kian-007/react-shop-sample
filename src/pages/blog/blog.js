@@ -4,7 +4,6 @@ import Button from '../../components/buttons/button';
 
 
 
-
 const Blog = () => {
     const [posts, setPosts] = useState([])
     const [loading, setLoading] = useState(false)
@@ -13,7 +12,7 @@ const Blog = () => {
 
     const loadPosts = async () => {
         setLoading(true);
-        const responsePosts = await fetch('https://run.mocky.io/v3/4dfd9a9e-dac7-40df-92b7-fede2863f1b9')
+        const responsePosts = await fetch('https://run.mocky.io/v3/11977b44-47ac-4d7b-ace2-da9cface9535')
         const posts = await responsePosts.json()
         setPosts(posts);
         setLoading(false);
@@ -22,6 +21,7 @@ const Blog = () => {
     useEffect(() => {
         loadPosts();
     }, [])
+    console.log('posts', posts);
     useEffect(() => {
         setPagesCount(calculatePagesCount());
     }, [posts])

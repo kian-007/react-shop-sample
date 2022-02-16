@@ -1,8 +1,8 @@
-import React, {useContext, useState, useReducer} from 'react';
+import React, {useContext} from 'react';
+import { CartContext } from '../../contexts/cartContext';
 import { ThemeContext } from '../../contexts/themeContext';
 import Button from '../buttons/button';
 import Image from '../images/image.js';
-import ProductItemsReducer from './productItems.reducer';
 import './productsItems.css';
 
 const ProductItems = ({ item }) => {
@@ -10,25 +10,23 @@ const ProductItems = ({ item }) => {
     const addCart_imgSrc = "../../add_circle3.png";
     const removeCart_imgSrc = "../../cart_remove.png";
     const themeValues = useContext(ThemeContext)
-    // const [added, setAdded] = useState(false)
-    const [state, dispatch] = useReducer(ProductItemsReducer, {
-        added: false,
-    } )
+    const {carts, dispatchCart} = useContext(CartContext)
+
+    const added = carts.includes(item.id)
     
     const handleAdd = () =>{
-        // setAdded(!added);
-        if(state.added){
-            dispatch({
+        if(added){
+            dispatchCart({
                 type: 'REMOVE_FROM_CART',
+                id: item.id,
             })
         }else{
-            dispatch({
+            dispatchCart({
                 type: "ADD_TO_CART",
+                id: item.id,
             })
         }
     }
-
-    console.log("state", state)
 
     return (
         <li>
@@ -36,7 +34,7 @@ const ProductItems = ({ item }) => {
             <Image imageSrc={item.image} />
             <span>{item.price}</span>
             <Button handleClick={handleAdd} style={{background: themeValues.theme.color}} >
-                {state.added ? (
+                {added ? (
                     <>
                         <Image myid="myImg" imageSrc={removeCart_imgSrc} />
                         Remove from Cart

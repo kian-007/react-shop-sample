@@ -1,7 +1,8 @@
-import React from 'react';
+import React,{useContext} from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
+import { CartContext } from '../../contexts/cartContext';
 // import { MdShoppingCart } from "react-icons/md";
 
 
@@ -9,6 +10,9 @@ const Header = () => {
     // let location = useLocation();
     // console.log("location", location);
     let {pathname} = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
+    const {carts} = useContext(CartContext)
+    console.log("carts", carts)
+
     let title = "";
     switch(pathname) {
         case '/': 
@@ -35,9 +39,9 @@ const Header = () => {
         <div className="header">
             <Navbar />
             <div className="cart">
-                <h4>0</h4>
+                <h4>{carts.length}</h4>
                 {/* <MdShoppingCart  /> */}
-                <img style={{width: '25px'}} src="../../cart_icon.png" alt="cart_icon"/>
+                <img src="../../cart_icon.png" alt="cart_icon"/>
             </div>
             <h3>{title} '^_^'</h3>
         </div>
