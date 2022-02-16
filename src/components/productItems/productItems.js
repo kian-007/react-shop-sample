@@ -1,4 +1,4 @@
-import React, {useContext} from 'react';
+import React, {useContext, useEffect, useRef} from 'react';
 import { CartContext } from '../../contexts/cartContext';
 import { ThemeContext } from '../../contexts/themeContext';
 import Button from '../buttons/button';
@@ -7,6 +7,7 @@ import './productsItems.css';
 
 const ProductItems = ({ item }) => {
 
+    const productItemsRef = useRef(null);
     const addCart_imgSrc = "../../add_circle3.png";
     const removeCart_imgSrc = "../../cart_remove.png";
     const themeValues = useContext(ThemeContext)
@@ -28,8 +29,12 @@ const ProductItems = ({ item }) => {
         }
     }
 
+    useEffect(() => {
+        productItemsRef.current.classList.add('visible')
+    }, [])
+
     return (
-        <li>
+        <li className="productItems" ref={productItemsRef}>
             <h4>{item.name}</h4>
             <Image imageSrc={item.image} />
             <span>{item.price}</span>

@@ -5,7 +5,6 @@ import './footer.css';
 const Footer = () => {
 
     const themeValues = useContext(ThemeContext)
-    console.log('themeVlues', themeValues)
     return (
         <div className="footer">
             <span>Developed By Kian</span>
