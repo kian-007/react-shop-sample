@@ -25,19 +25,19 @@
     {
         "id": "7c0d3578-e240-4c6a-b7ee-ac7c63430379",
         "name": "lipgloss",
-        "image": "../images/bags1.jpg",
+        "image": "../images/abag1.jpg",
         "price": 35
     },
     {
         "id": "6cd10f25-5c21-4f97-9885-00cd5b05b47d",
         "name": "Shoes",
-        "image": "../images/brushes.jpg",
+        "image": "../images/lamp6.jpg",
         "price": 25
     },
     {
         "id": "b3c82270-98b4-4776-89ba-facea63b371a",
         "name": "Coat",
-        "image": "../images/bags2.jpg",
+        "image": "../images/abag3.jpg",
         "price": 25
     }
 ]

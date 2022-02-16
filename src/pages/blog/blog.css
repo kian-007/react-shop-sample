@@ -47,3 +47,26 @@
         margin-left: 10px;
     }
 }
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@media only screen and (max-width: 450px) {
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+        }
+        100% {
+            opacity: 1;
+        }
+    }
+    .blog .blogItem {
+        animation: fadeIn 0.7s;
+    }
+}
