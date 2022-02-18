@@ -5,6 +5,8 @@ import PRODUCTS from '../../App/PRODUCTS.json';
 import Image from '../images/image';
 
 
+
+
 const SingleProduct = () => {
     const { id } = useParams();
     const product = PRODUCTS.find((item) => item.id === id);
