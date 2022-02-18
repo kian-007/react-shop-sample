@@ -1,10 +1,18 @@
-import React from 'react';
+import React, {useEffect} from 'react';
 import { Link } from 'react-router-dom';
 import Button from '../buttons/button';
 import './offcanvas.css';
+import $ from 'jquery';
 
 
 const Offcanvas = () => {
+
+    useEffect(() => {
+        $('a').on('click', function () {
+            $('.sidenav').css('width', '0')
+            $('#main').css('margin-left', '0')
+        })
+    }, [])
 
 
     /* Set the width of the side navigation to 250px and the left margin of the page content to 250px */
@@ -20,6 +28,7 @@ const Offcanvas = () => {
     }
 
 
+
     return (
         <div className="offcanvas">
             <div id="mySidenav" class="sidenav">
@@ -32,12 +41,12 @@ const Offcanvas = () => {
 
             {/* <!-- Use any element to open the sidenav --> */}
             <button className="menuButton" onClick={openNav}>
-                <img src="../../offcanvas.png" alt="offcanvas"/>
+                <img src="../../offcanvas.png" alt="offcanvas" />
             </button>
 
             {/* <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page --> */}
             <div id="main">
-                
+
             </div>
         </div>
     )

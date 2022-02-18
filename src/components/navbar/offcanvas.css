@@ -75,11 +75,7 @@
     float: right;
 }
 
-.mySidenav.offcanvas-expanded,
-#main.offcanvas-expanded {
-    width: 250px;
-}
-
 .menuButton {
     border-radius: 5px;
+    cursor: pointer;
 }

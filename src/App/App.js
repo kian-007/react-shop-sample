@@ -18,6 +18,7 @@ import {
 
 function App() {
   // console.log("PRODUCTS", PRODUCTS);
+  
   return (
     <ThemeContextProvider>
       <div className="App">
