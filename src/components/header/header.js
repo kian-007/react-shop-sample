@@ -3,7 +3,7 @@ import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
 import { CartContext } from '../../contexts/cartContext';
-import Offcanvas from '../navbar/ofcanvas';
+import Offcanvas from '../navbar/offcanvas';
 // import { MdShoppingCart } from "react-icons/md";
 
 
@@ -39,7 +39,7 @@ const Header = () => {
     return (
         <div className="header">
             <Navbar />
-            {/* <Offcanvas /> */}
+            <Offcanvas />
             <div className="cart">
                 <h4>{carts.length}</h4>
                 {/* <MdShoppingCart  /> */}

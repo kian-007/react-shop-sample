@@ -28,13 +28,12 @@
     margin: -3px 0;
 }
 
-
-/* .navbar {
+.navbar {
     display: none;
 }
 
 .offcanvas {
-    display: none;
+    display: inline-block;
 }
 
 @media only screen and (min-width: 450px) {
@@ -42,6 +41,6 @@
         display: inline-block;
     }
     .offcanvas {
-        display: inline-block;
+        display: none;
     }
-} */
+}

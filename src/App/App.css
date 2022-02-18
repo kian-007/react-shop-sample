@@ -7,9 +7,9 @@
 }
 
 .heading1 {
-    font-size: 22px;
+    font-size: 22px !important;
 }
 
 p {
-    font-size: 13px;
+    font-size: 13px !important;
 }
