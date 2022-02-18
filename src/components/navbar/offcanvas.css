@@ -71,11 +71,10 @@
     }
 }
 
-.offcanvas button {
+#menuButton {
+    margin-top: 5px;
     float: right;
-}
-
-.menuButton {
-    border-radius: 5px;
+    border: none;
     cursor: pointer;
+    transition: transform 0.5s;
 }

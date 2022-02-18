@@ -1,6 +1,5 @@
-import React, {useEffect} from 'react';
+import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import Button from '../buttons/button';
 import './offcanvas.css';
 import $ from 'jquery';
 
@@ -9,30 +8,32 @@ const Offcanvas = () => {
 
     useEffect(() => {
         $('a').on('click', function () {
-            $('.sidenav').css('width', '0')
+            $('#mySidenav').css('width', '0')
             $('#main').css('margin-left', '0')
+            document.getElementById("menuButton").style.transform = "rotate(0deg)";
         })
     }, [])
-
 
     /* Set the width of the side navigation to 250px and the left margin of the page content to 250px */
     function openNav() {
         document.getElementById("mySidenav").style.width = "250px";
         document.getElementById("main").style.marginLeft = "250px";
+        document.getElementById("menuButton").style.transform = "rotate(90deg)";
     }
 
     /* Set the width of the side navigation to 0 and the left margin of the page content to 0 */
     function closeNav() {
         document.getElementById("mySidenav").style.width = "0";
         document.getElementById("main").style.marginLeft = "0";
+        document.getElementById("menuButton").style.transform = "rotate(0deg)";
     }
 
 
 
     return (
         <div className="offcanvas">
-            <div id="mySidenav" class="sidenav">
-                <Link to="#" class="closebtn" onClick={closeNav}>&times;</Link>
+            <div id="mySidenav" className="sidenav">
+                <Link to="#" className="closebtn" onClick={closeNav}>&times;</Link>
                 <Link to="/shop">Shop</Link>
                 <Link to="/blog">Blog</Link>
                 <Link to="about">About</Link>
@@ -40,7 +41,7 @@ const Offcanvas = () => {
             </div>
 
             {/* <!-- Use any element to open the sidenav --> */}
-            <button className="menuButton" onClick={openNav}>
+            <button id="menuButton" onClick={openNav}>
                 <img src="../../offcanvas.png" alt="offcanvas" />
             </button>
 
