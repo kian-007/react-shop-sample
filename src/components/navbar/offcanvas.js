@@ -7,11 +7,21 @@ import $ from 'jquery';
 const Offcanvas = () => {
 
     useEffect(() => {
-        $('a').on('click', function () {
+        // $('a').on('click', function () {
+        //     $('#mySidenav').css('width', '0')
+        //     $('#main').css('margin-left', '0')
+        //     document.getElementById("menuButton").style.transform = "rotate(0deg)";
+        // })
+
+        var slct = $('#menuButton')
+        // console.log("slct", slct)
+        slct.on('blur', function(){
             $('#mySidenav').css('width', '0')
             $('#main').css('margin-left', '0')
             document.getElementById("menuButton").style.transform = "rotate(0deg)";
         })
+            
+        
     }, [])
 
     /* Set the width of the side navigation to 250px and the left margin of the page content to 250px */

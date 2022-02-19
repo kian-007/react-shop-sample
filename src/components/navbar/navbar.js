@@ -1,15 +1,10 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import './navbar.css';
 import { Link } from 'react-router-dom';
-import $ from 'jquery';
+
 
 const Navbar = () => {
 
-    useEffect(() => {
-        $('a').on('mouseenter', function () {
-            $(this).find('button').css('background-color', 'white')
-        })
-    }, [])
 
 
     return (

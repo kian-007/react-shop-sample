@@ -18,7 +18,7 @@ const SingleProduct = () => {
 
     return (
         <div className="singleProduct" ref={singleProductRef}>
-            <Image myid="single" imageSrc={product.image} />
+            <Image myid="singleImg" imageSrc={product.image} />
             <div className="info">
                 <div>
                     <h3>Name: </h3>
