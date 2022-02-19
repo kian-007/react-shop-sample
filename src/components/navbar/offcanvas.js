@@ -12,7 +12,6 @@ const Offcanvas = () => {
         //     $('#main').css('margin-left', '0')
         //     document.getElementById("menuButton").style.transform = "rotate(0deg)";
         // })
-
         var slct = $('#menuButton')
         // console.log("slct", slct)
         slct.on('blur', function(){
@@ -20,8 +19,6 @@ const Offcanvas = () => {
             $('#main').css('margin-left', '0')
             document.getElementById("menuButton").style.transform = "rotate(0deg)";
         })
-            
-        
     }, [])
 
     /* Set the width of the side navigation to 250px and the left margin of the page content to 250px */
@@ -30,14 +27,12 @@ const Offcanvas = () => {
         document.getElementById("main").style.marginLeft = "250px";
         document.getElementById("menuButton").style.transform = "rotate(90deg)";
     }
-
     /* Set the width of the side navigation to 0 and the left margin of the page content to 0 */
     function closeNav() {
         document.getElementById("mySidenav").style.width = "0";
         document.getElementById("main").style.marginLeft = "0";
         document.getElementById("menuButton").style.transform = "rotate(0deg)";
     }
-
 
 
     return (
@@ -57,7 +52,7 @@ const Offcanvas = () => {
 
             {/* <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page --> */}
             <div id="main">
-
+                
             </div>
         </div>
     )

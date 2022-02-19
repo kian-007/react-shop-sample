@@ -1,5 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import Button from '../../components/buttons/button';
+import { ValidateEmail, ValidateSubject } from '../../utils/validation';
 import './contact.css';
 
 
@@ -8,35 +9,46 @@ const Contact = () => {
     const [subject, setSubject] = useState('')
     const [email, setEmail] = useState('')
     const [description, setDescription] = useState('')
-    const[errors, setErrors] = useState({})
+    const [errors, setErrors] = useState({})
     const inputSubjectRef = useRef(null)
 
     const handleChangeInputSubject = (event) => {
-        setSubject(event.target.value);
+        if (ValidateSubject(event.target.value)) {
+            setErrors({
+                ...errors,
+                subject: null,
+            })
+            setSubject(event.target.value);
+        } else {
+            setErrors({
+                ...errors,
+                subject: 'The subject must be more than 8 characters!'
+            })
+        }
     }
 
-    const validateEmail = (email) => {
-        return String(email)
-          .toLowerCase()
-          .match(
-            /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
-          );
-      };
+    console.log('subject: ', subject)
+    console.log('email: ', email)
+    console.log('errors: ', errors)
+    console.log('description: ', description)
+
+
 
     const handleChangeInputEmail = (event) => {
-        if (validateEmail(event.target.value)){
+        if (ValidateEmail(event.target.value)) {
             setErrors({
                 ...errors,
                 email: null,
             })
             setEmail(event.target.value);
-        }else{
+        } else {
             setErrors({
                 ...errors,
-                email: 'Email is not valid'
+                email: 'Email is not valid!'
             })
         }
     }
+
     const handleChangeTextArea = (event) => {
         setDescription(event.target.value);
     }
@@ -54,11 +66,13 @@ const Contact = () => {
         <div className="contact">
             <div className="formControl">
                 <input ref={inputSubjectRef} onChange={handleChangeInputSubject} type="text" placeholder="Subject" />
+                <br />
+                {errors.subject && <span>{errors.subject}</span>}
             </div>
             <div className="formControl">
                 <input onChange={handleChangeInputEmail} type="email" placeholder="Email" />
-                <br/>
-                {errors.email&&<span>{errors.email}</span>}
+                <br />
+                {errors.email && <span>{errors.email}</span>}
             </div>
             <div className="formControl">
                 <textarea onChange={handleChangeTextArea} placeholder="Your Request here">
