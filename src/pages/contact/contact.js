@@ -27,11 +27,6 @@ const Contact = () => {
         }
     }
 
-    console.log('subject: ', subject)
-    console.log('email: ', email)
-    console.log('errors: ', errors)
-    console.log('description: ', description)
-
 
 
     const handleChangeInputEmail = (event) => {

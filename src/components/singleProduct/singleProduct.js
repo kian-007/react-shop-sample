@@ -3,6 +3,7 @@ import './singleProduct.css';
 import { useParams } from 'react-router-dom';
 import PRODUCTS from '../../App/PRODUCTS.json';
 import Image from '../images/image';
+import { PROJECT_URL } from '../../config/general';
 
 
 
@@ -18,7 +19,7 @@ const SingleProduct = () => {
 
     return (
         <div className="singleProduct" ref={singleProductRef}>
-            <Image myid="singleImg" imageSrc={product.image} />
+            <Image myid="singleImg" imageSrc={`${PROJECT_URL}/images/${product.image}`} />
             <div className="info">
                 <div>
                     <h3>Name: </h3>
