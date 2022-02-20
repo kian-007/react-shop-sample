@@ -1,10 +1,10 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "44b8e5643552a91c8c28e54ed1840544",
+    "revision": "ff4c8bdeea23ee5bf17d52d623ba9826",
     "url": "/react-shop-sample/index.html"
   },
   {
-    "revision": "aef7555443ce3067a64c",
+    "revision": "85a32cc5669612361483",
     "url": "/react-shop-sample/static/css/main.f8429740.chunk.css"
   },
   {
@@ -12,8 +12,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/react-shop-sample/static/js/2.9e87b346.chunk.js"
   },
   {
-    "revision": "aef7555443ce3067a64c",
-    "url": "/react-shop-sample/static/js/main.7b0ca298.chunk.js"
+    "revision": "85a32cc5669612361483",
+    "url": "/react-shop-sample/static/js/main.5462bd53.chunk.js"
   },
   {
     "revision": "6ca0cda84ea60206f85a",
