@@ -4,7 +4,7 @@ import './header.css';
 import { useLocation } from 'react-router-dom';
 import { CartContext } from '../../contexts/cartContext';
 import Offcanvas from '../navbar/offcanvas';
-// import { MdShoppingCart } from "react-icons/md";
+import { MdShoppingCart } from "react-icons/md";
 
 
 const Header = () => {
@@ -42,8 +42,8 @@ const Header = () => {
             <Offcanvas />
             <div className="cart">
                 <h4>{carts.length}</h4>
-                {/* <MdShoppingCart  /> */}
-                <img src="../../cart_icon.png" alt="cart_icon"/>
+                <MdShoppingCart size="25px" style={{margin: '-3px 0'}}/>
+                {/* <img src="../../cart_icon.png" alt="cart_icon"/> */}
             </div>
             <h3>{title} '^_^'</h3>
         </div>
