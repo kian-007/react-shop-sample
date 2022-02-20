@@ -15,8 +15,6 @@ const ProductItems = ({ item }) => {
     const themeValues = useContext(ThemeContext)
     const {carts, dispatchCart} = useContext(CartContext)
 
-    console.log("PROJECT_URL", PROJECT_URL)
-
     const added = carts.includes(item.id)
     
     const handleAdd = () =>{
@@ -42,7 +40,7 @@ const ProductItems = ({ item }) => {
             <Link to={`/product/${item.id}`}>
                 <h4>{item.name}</h4>
             </Link>
-            <Image imageSrc={item.image} />
+            <Image imageSrc={`${PROJECT_URL}/images/${item.image}`} />
             <span>{item.price}</span>
             <Button handleClick={handleAdd} style={{background: themeValues.theme.color}} >
                 {added ? (
