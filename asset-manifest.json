@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/react-shop-sample/static/css/main.f8429740.chunk.css",
-    "main.js": "/react-shop-sample/static/js/main.5462bd53.chunk.js",
-    "main.js.map": "/react-shop-sample/static/js/main.5462bd53.chunk.js.map",
+    "main.js": "/react-shop-sample/static/js/main.627af193.chunk.js",
+    "main.js.map": "/react-shop-sample/static/js/main.627af193.chunk.js.map",
     "runtime~main.js": "/react-shop-sample/static/js/runtime~main.9e21ce8a.js",
     "runtime~main.js.map": "/react-shop-sample/static/js/runtime~main.9e21ce8a.js.map",
     "static/js/2.9e87b346.chunk.js": "/react-shop-sample/static/js/2.9e87b346.chunk.js",
     "static/js/2.9e87b346.chunk.js.map": "/react-shop-sample/static/js/2.9e87b346.chunk.js.map",
     "index.html": "/react-shop-sample/index.html",
-    "precache-manifest.d422db525ef8c2fa205d5b518139ca85.js": "/react-shop-sample/precache-manifest.d422db525ef8c2fa205d5b518139ca85.js",
+    "precache-manifest.8a2684ef2a5585e91e4f0f5484ba8fc8.js": "/react-shop-sample/precache-manifest.8a2684ef2a5585e91e4f0f5484ba8fc8.js",
     "service-worker.js": "/react-shop-sample/service-worker.js",
     "static/css/main.f8429740.chunk.css.map": "/react-shop-sample/static/css/main.f8429740.chunk.css.map"
   }
