@@ -42,7 +42,7 @@ const ProductItems = ({ item }) => {
             <Link to={`/product/${item.id}`}>
                 <h4>{item.name}</h4>
             </Link>
-            <Image imageSrc={`${PROJECT_URL}/images/${item.image}`} />
+            <Image imageSrc={item.image} />
             <span>{item.price}</span>
             <Button handleClick={handleAdd} style={{background: themeValues.theme.color}} >
                 {added ? (

@@ -1,43 +1,43 @@
 [{
         "id": "b9ce003b-c9e3-433b-b715-78f35f379ce7",
         "name": "Mirror",
-        "image": "bags1.jpg",
+        "image": "../images/bags1.jpg",
         "price": 20
     },
     {
         "id": "b0a53557-844c-4132-baf6-bd5ede666865",
         "name": "Bag",
-        "image": "bags2.jpg",
+        "image": "../images/bags2.jpg",
         "price": 45
     },
     {
         "id": "cb08e432-242f-4140-b3f3-b7d51e1f7540",
         "name": "Brush",
-        "image": "mirror1.jpg",
+        "image": "../images/mirror1.jpg",
         "price": 250
     },
     {
         "id": "502431b3-05c6-40ab-a619-0fc7fda3d66b",
         "name": "cream",
-        "image": "brushes.jpg",
+        "image": "../images/brushes.jpg",
         "price": 25
     },
     {
         "id": "7c0d3578-e240-4c6a-b7ee-ac7c63430379",
         "name": "lipgloss",
-        "image": "abag1.jpg",
+        "image": "../images/abag1.jpg",
         "price": 35
     },
     {
         "id": "6cd10f25-5c21-4f97-9885-00cd5b05b47d",
         "name": "Shoes",
-        "image": "lamp6.jpg",
+        "image": "../images/lamp6.jpg",
         "price": 25
     },
     {
         "id": "b3c82270-98b4-4776-89ba-facea63b371a",
         "name": "Coat",
-        "image": "abag3.jpg",
+        "image": "../images/abag3.jpg",
         "price": 25
     }
 ]
