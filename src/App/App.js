@@ -22,7 +22,7 @@ function App() {
   return (
     <ThemeContextProvider>
       <div className="App">
-        <Router>
+        <Router basename="/react-shop-sample">
           <Layout>
             <Routes>
               <Route path="/" element={<Home />} />

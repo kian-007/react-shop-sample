@@ -15,6 +15,8 @@ const ProductItems = ({ item }) => {
     const themeValues = useContext(ThemeContext)
     const {carts, dispatchCart} = useContext(CartContext)
 
+    console.log("PROJECT_URL", PROJECT_URL)
+
     const added = carts.includes(item.id)
     
     const handleAdd = () =>{
