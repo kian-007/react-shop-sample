@@ -12,7 +12,7 @@ const Offcanvas = () => {
             $('#mySidenav').css('width', '0')
             $('#main').css('margin-left', '0')
             document.getElementById("menuButton").style.transform = "rotate(0deg)";
-            document.body.style.backgroundColor = "white";
+            // document.body.style.backgroundColor = "white";
         })
     }, [])
 
@@ -21,14 +21,14 @@ const Offcanvas = () => {
         document.getElementById("mySidenav").style.width = "250px";
         document.getElementById("main").style.marginLeft = "250px";
         document.getElementById("menuButton").style.transform = "rotate(90deg)";
-        document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
+        // document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
     }
     /* Set the width of the side navigation to 0 and the left margin of the page content to 0 */
     function closeNav() {
         document.getElementById("mySidenav").style.width = "0";
         document.getElementById("main").style.marginLeft = "0";
         document.getElementById("menuButton").style.transform = "rotate(0deg)";
-        document.body.style.backgroundColor = "white";
+        // document.body.style.backgroundColor = "white";
     }
 
 
