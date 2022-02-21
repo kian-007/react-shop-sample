@@ -1,0 +1,11 @@
+@import './variable.scss';
+.productItems {
+    opacity: 0;
+    &.visible {
+        opacity: 1;
+    }
+}
+
+.added {
+    background-color: $added-background-color;
+}

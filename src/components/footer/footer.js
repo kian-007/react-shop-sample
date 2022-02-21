@@ -9,11 +9,11 @@ const Footer = () => {
         <div className="footer">
             <span>Developed By Kian</span>
             <div>
-                <button onClick={()=> themeValues.setActiveTheme('green')} className="green">
-                    Green
+                <button onClick={()=> themeValues.setActiveTheme('white')} className="white">
+                    White
                 </button>
-                <button onClick={()=> themeValues.setActiveTheme('blue')} className="blue">
-                    Blue
+                <button onClick={()=> themeValues.setActiveTheme('red')} className="red">
+                    Red
                 </button>
             </div>
         </div>

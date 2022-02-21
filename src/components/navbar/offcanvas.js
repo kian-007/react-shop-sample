@@ -26,12 +26,14 @@ const Offcanvas = () => {
         document.getElementById("mySidenav").style.width = "250px";
         document.getElementById("main").style.marginLeft = "250px";
         document.getElementById("menuButton").style.transform = "rotate(90deg)";
+        document.body.style.opacity = "0.5";
     }
     /* Set the width of the side navigation to 0 and the left margin of the page content to 0 */
     function closeNav() {
         document.getElementById("mySidenav").style.width = "0";
         document.getElementById("main").style.marginLeft = "0";
         document.getElementById("menuButton").style.transform = "rotate(0deg)";
+        document.body.style.opacity = "1";
     }
 
 

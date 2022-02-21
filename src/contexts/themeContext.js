@@ -3,14 +3,14 @@ import React,{useState, createContext} from 'react';
 export const ThemeContext = createContext();
 const ThemeContextProvider = (props) =>{
     const theme = {
-        green: {
-            color: "rgb(51, 255, 170)",
+        white: {
+            color: "rgb(255, 255, 255)",
         },
-        blue: {
-            color: "rgb(119, 175, 255)",
+        red: {
+            color: "rgb(240, 50, 100)",
         }
     }
-    const [activeTheme, setActiveTheme] = useState('blue')
+    const [activeTheme, setActiveTheme] = useState('white')
     return(
         <ThemeContext.Provider value={{...props, theme: theme[activeTheme], activeTheme, setActiveTheme}}>
             {props.children}

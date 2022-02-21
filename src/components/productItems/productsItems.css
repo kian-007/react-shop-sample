@@ -1,7 +1,0 @@
-.productItems {
-    opacity: 0;
-}
-
-.productItems.visible {
-    opacity: 1;
-}
