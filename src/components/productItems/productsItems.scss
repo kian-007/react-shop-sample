@@ -6,6 +6,9 @@
     }
 }
 
-.added {
+.Button.added {
     background-color: $added-background-color;
+    &:hover {
+        background-color: #ff0;
+    }
 }

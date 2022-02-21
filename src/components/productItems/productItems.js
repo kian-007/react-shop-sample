@@ -3,7 +3,7 @@ import {Link} from 'react-router-dom';
 import { PROJECT_URL } from '../../config/general';
 import { CartContext } from '../../contexts/cartContext';
 import { ThemeContext } from '../../contexts/themeContext';
-import Button from '../buttons/button';
+import ButtonComponent from '../buttons/button';
 import Image from '../images/image.js';
 import './productsItems.scss';
 
@@ -42,7 +42,7 @@ const ProductItems = ({ item }) => {
             </Link>
             <Image imageSrc={`${PROJECT_URL}/images/${item.image}`} />
             <span>{item.price}</span>
-            <Button handleClick={handleAdd} style={{color: themeValues.theme.color}} 
+            <ButtonComponent handleClick={handleAdd} style={{color: themeValues.theme.color}} 
             cl={added? "added" : ""}>
                 {added ? (
                     <>
@@ -55,7 +55,7 @@ const ProductItems = ({ item }) => {
                         Add to Cart
                     </>
                 )}
-            </Button>
+            </ButtonComponent>
         </li>
     )
 }

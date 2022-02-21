@@ -1,4 +1,4 @@
-.mybutton {
+.Button {
     background-color: #77afff;
     color: #fff;
     font-weight: 600;
@@ -7,7 +7,7 @@
     padding: 10px;
 }
 
-.mybutton:hover {
+.Button:hover {
     opacity: 0.7;
     cursor: pointer;
 }
