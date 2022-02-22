@@ -1,0 +1,10 @@
+.slideshow div {
+    margin: 0 auto;
+    width: 500px;
+}
+
+.slideshow div img {
+    width: 300px;
+    height: 300px;
+    margin: 0 auto;
+}
