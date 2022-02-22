@@ -8,3 +8,12 @@
     height: 300px;
     margin: 0 auto;
 }
+
+@media only screen and (max-width: 450px) {
+    .slideshow div {
+        width: 100%;
+    }
+    .slideshow div img {
+        width: 90%;
+    }
+}
