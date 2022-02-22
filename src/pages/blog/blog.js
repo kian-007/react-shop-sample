@@ -64,7 +64,7 @@ const Blog = () => {
                 <ul className="pagination">
                     {new Array(pagesCount).fill(0).map((item, index) => (
                         <li className={activePageNumber === index + 1 ? 'active' : ''}>
-                            <Button handleClick={() => { handleClickOnPages(index + 1) }}>
+                            <Button  handleClick={() => { handleClickOnPages(index + 1) }}>
                                 {index + 1}
                             </Button>
                         </li>
