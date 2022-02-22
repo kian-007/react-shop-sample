@@ -5,6 +5,7 @@ import Image from "../images/image";
 import './slideshow.css';
 
 
+
 const ReactSlick = ({ item }) => {
 
     const settings = {
@@ -18,12 +19,25 @@ const ReactSlick = ({ item }) => {
 
     return (
         <div className="slideshow">
-            <h2> Single Item</h2>
+            {/* <h2> Single Item</h2> */}
             <Slider {...settings}>
-                {item.map((item) =>
+                {/* {item.map((item) =>
                     <div>
                         <Image imageSrc={`${PROJECT_URL}/images/${item.image}`} />
-                    </div>)}
+                    </div>
+                )} */}
+
+                <div>
+                    <img src={`${PROJECT_URL}/images/bags2.jpg`} />
+                </div>
+                <div>
+                    <img src={`${PROJECT_URL}/images/bags2.jpg`} />
+                </div>
+                <div>
+                    <img src={`${PROJECT_URL}/images/bags2.jpg`} />
+                </div>
+
+
             </Slider>
         </div>
     );
