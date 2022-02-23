@@ -34,6 +34,7 @@
 
 @media only screen and (max-width: 450px) {
     .placeholder div {
-        width: 115px;
+        width: 100px;
+        width: 250px;
     }
 }
