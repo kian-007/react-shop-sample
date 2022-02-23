@@ -1,14 +1,53 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+import PRODUCTS from '../../App/PRODUCTS.json'
 import ProductItems from '../productItems/productItems';
 import ReactSlick from '../slideshow/slideshow';
+import MySpinner from '../spinner/spinner';
 import './products.css';
 
 
-const Products = ({ data }) => {   //be 2 ravesh mishe props ro ferestad..... 1- {data}  2-props.data
-    // console.log(props)
+const Products = () => {
+    const [data, setData] = useState([]);
+
+    const mystyle = {
+        border: '#aaa solid 7px',
+        borderTop: 'purple solid 7px',
+        borderBottom: 'purple solid 7px',
+        width: '70px',
+        height: '70px',
+        marginTop: '50%',
+        marginLeft: 'auto'
+    }
+
+    const loaderholder = {
+        backgroundColor: '#bbb',
+        padding: '0',
+        margin: '10px',
+        width: '200px',
+        height: '350px',
+        flexDirection: 'column',
+    }
+
+
+
+    useEffect(() => {
+        setInterval(() => {
+            setData(PRODUCTS);
+        }, 15000);
+    }, [])
+
     return (
         <div>
             <ReactSlick item={data} />
+            {data.length === 0 && (
+                <div className="placeholder">
+                    {[1, 2, 3, 4, 5, 6, 7].map(() => (
+                        <div>
+                            <MySpinner loaderholder={loaderholder} mystyle={mystyle} />
+                        </div>
+                    ))}
+                </div>
+            )}
             <ul className="products">
                 {data.map((item) => (
                     <ProductItems item={item} />
