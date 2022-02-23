@@ -33,7 +33,7 @@ const Products = () => {
     useEffect(() => {
         setInterval(() => {
             setData(PRODUCTS);
-        }, 1000);
+        }, 500);
     }, [])
 
     return (
