@@ -33,7 +33,7 @@
 }
 
 @media only screen and (max-width: 450px) {
-    .placeholder div {
-        width: 100px;
+    .placeholder {
+        display: none;
     }
 }

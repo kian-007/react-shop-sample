@@ -45,7 +45,7 @@ const Products = () => {
                     <div className="placeholder">
                         {[1, 2, 3, 4, 5, 6, 7].map(() => (
                             <div>
-                                <MySpinner loaderholderClass="lhc" loaderholderStyle={loaderholderStyle} loaderStyle={mystyle} />
+                                <MySpinner loaderholderStyle={loaderholderStyle} loaderStyle={mystyle} />
                             </div>
                         ))}
                     </div>

@@ -1,8 +1,8 @@
 import React from 'react';
 
-const MySpinner = ({loaderStyle, loaderholderStyle, loaderholderClass}) => {
+const MySpinner = ({loaderStyle, loaderholderStyle }) => {
     return(
-        <div style={{...loaderholderStyle}} className={`loader-holder ${loaderholderClass}`}>
+        <div style={{...loaderholderStyle}} className="loader-holder">
             <div style={{...loaderStyle}} className="loader"></div>
         </div>
     )
