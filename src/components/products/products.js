@@ -19,7 +19,7 @@ const Products = () => {
         marginLeft: 'auto'
     }
 
-    const loaderholder = {
+    const loaderholderStyle = {
         backgroundColor: '#bbb',
         padding: '0',
         margin: '10px',
@@ -43,7 +43,7 @@ const Products = () => {
                 <div className="placeholder">
                     {[1, 2, 3, 4, 5, 6, 7].map(() => (
                         <div>
-                            <MySpinner loaderholder={loaderholder} mystyle={mystyle} />
+                            <MySpinner loaderholderStyle={loaderholderStyle} loaderStyle={mystyle} />
                         </div>
                     ))}
                 </div>
