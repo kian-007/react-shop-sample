@@ -33,7 +33,7 @@
 }
 
 @media only screen and (max-width: 450px) {
-    .loaderholder {
+    .loader-holder {
         width: 115px;
     }
 }
