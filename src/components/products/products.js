@@ -39,16 +39,17 @@ const Products = () => {
     return (
         <div>
             <ReactSlick item={data} />
-            {data.length === 0 && (
-                <div className="placeholder">
-                    {[1, 2, 3, 4, 5, 6, 7].map(() => (
-                        <div>
-                            <MySpinner loaderholderClass="lhc" loaderholderStyle={loaderholderStyle} loaderStyle={mystyle} />
-                        </div>
-                    ))}
-                </div>
-            )}
+
             <ul className="products">
+                {data.length === 0 && (
+                    <div className="placeholder">
+                        {[1, 2, 3, 4, 5, 6, 7].map(() => (
+                            <div>
+                                <MySpinner loaderholderClass="lhc" loaderholderStyle={loaderholderStyle} loaderStyle={mystyle} />
+                            </div>
+                        ))}
+                    </div>
+                )}
                 {data.map((item) => (
                     <ProductItems item={item} />
                 ))}
