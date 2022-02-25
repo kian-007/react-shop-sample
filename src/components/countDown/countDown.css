@@ -1,0 +1,18 @@
+.countDown div {
+    float: left;
+    margin: 15px 7px;
+    font-size: 12px;
+    border: 2px solid purple;
+    background-color: #fa0;
+}
+
+.countDown span {
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 5px;
+    color: #fff;
+}
+
+.countDown span:nth-child(2) {
+    border-right: 2px solid purple;
+}
