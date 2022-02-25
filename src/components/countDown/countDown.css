@@ -5,7 +5,7 @@
     border: 2px solid purple;
     background-color: #fa0;
     border-radius: 5px;
-    box-shadow: 7px 5px 7px #fa0, inset -7px -10px 7px #f53;
+    filter: drop-shadow(4px 4px 3px #f53);
 }
 
 .countDown span {
