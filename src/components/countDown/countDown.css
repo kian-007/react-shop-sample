@@ -1,18 +1,29 @@
-.countDown div {
+.countDown .first {
     float: left;
-    margin: 15px 7px;
-    font-size: 12px;
+    margin: 15px 5px;
+    font-size: 15px;
     border: 2px solid purple;
     background-color: #fa0;
+    border-radius: 5px;
+    filter: drop-shadow(4px 4px 3px #f53);
 }
 
 .countDown span {
     font-weight: bolder;
-    font-size: 20px;
-    margin-left: 5px;
+    font-size: 25px;
     color: #fff;
+    margin: 0 2px;
+    padding-right: 2px;
+    text-shadow: 5px 5px 5px black;
 }
 
-.countDown span:nth-child(2) {
+.countDown span:nth-child(1) {
     border-right: 2px solid purple;
+    border-collapse: separate;
+    border-spacing: 5px;
+}
+
+.first div {
+    display: flex;
+    justify-content: center;
 }

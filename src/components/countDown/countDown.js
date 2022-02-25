@@ -23,31 +23,31 @@ const CountDown = () => {
         setTimeout(() => {
             setCount(count + 1)
 
-            if(second2 > 0){
+            if (second2 > 0) {
                 setSecond2(second2 - 1)
                 return
             }
-            if(second1 > 0){
-                setSecond1(second1-1)
+            if (second1 > 0) {
+                setSecond1(second1 - 1)
                 setSecond2(9)
                 return
             }
 
-            if(minute2 > 0){
+            if (minute2 > 0) {
                 setMinute2(minute2 - 1)
                 setSecond2(9)
                 setSecond1(5)
                 return
             }
-            if(minute1 > 0){
-                setMinute1(minute1-1)
+            if (minute1 > 0) {
+                setMinute1(minute1 - 1)
                 setMinute2(9)
                 setSecond2(9)
                 setSecond1(5)
                 return
             }
 
-            if(hour2 > 0){
+            if (hour2 > 0) {
                 setHour2(hour2 - 1)
                 setSecond2(9)
                 setSecond1(5)
@@ -55,8 +55,8 @@ const CountDown = () => {
                 setMinute1(5)
                 return
             }
-            if(hour1 > 0){
-                setHour1(hour1-1)
+            if (hour1 > 0) {
+                setHour1(hour1 - 1)
                 setHour2(9)
                 setSecond2(9)
                 setSecond1(5)
@@ -70,20 +70,26 @@ const CountDown = () => {
 
     return (
         <div className="countDown">
-            <div>
+            <div className="first">
                 Hours <br />
-                <span>{hour1}</span>
-                <span>{hour2}</span>
+                <div >
+                    <span>{hour1}</span>
+                    <span>{hour2}</span>
+                </div>
             </div>
-            <div>
+            <div className="first">
                 Minutes <br />
-                <span>{minute1}</span>
-                <span>{minute2}</span>
+                <div >
+                    <span>{minute1}</span>
+                    <span>{minute2}</span>
+                </div>
             </div>
-            <div>
+            <div className="first">
                 Seconds <br />
-                <span>{second1}</span>
-                <span>{second2}</span>
+                <div >
+                    <span>{second1}</span>
+                    <span>{second2}</span>
+                </div>
             </div>
         </div>
     )
