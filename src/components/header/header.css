@@ -4,11 +4,11 @@
     border-top: 2px solid #aaa;
     border-bottom: 1px solid #ccc;
     background-color: #eee;
-    padding-bottom: 10px;
+    padding-bottom: 15px;
 }
 
 .header h3 {
-    margin: 0 60px;
+    margin: 10px 60px;
     color: #333;
 }
 
@@ -48,5 +48,9 @@
         width: 101%;
         margin-top: -6%;
         padding-right: 2px;
+    }
+    .header .cart {
+        position: relative;
+        margin: 50px 0;
     }
 }

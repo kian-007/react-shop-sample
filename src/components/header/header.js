@@ -42,7 +42,7 @@ const Header = () => {
             <Offcanvas />
             <div className="cart">
                 <h4>{carts.length}</h4>
-                <MdShoppingCart size="25px" style={{margin: '-3px 0'}}/>
+                <MdShoppingCart className="MdShoppingCart" size="25px" style={{margin: '-3px 0'}}/>
                 {/* <img src="../../cart_icon.png" alt="cart_icon"/> */}
             </div>
             <h3>{title} '^_^'</h3>
