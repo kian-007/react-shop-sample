@@ -6,7 +6,7 @@
     margin: auto;
     margin-bottom: 0;
     clear: both;
-    height: 5%;
+    height: 30px;
     overflow: auto;
 }
 
@@ -25,7 +25,19 @@
 .footer button {
     float: right;
     margin-right: 10px;
-    margin-top: -20px;
+    margin-top: -13px;
     border-radius: 2px;
     color: #333;
+    cursor: pointer;
+    border: none;
+    height: 80%;
+}
+
+.footer div {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer button:hover {
+    opacity: .8;
 }
