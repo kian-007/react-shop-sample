@@ -4,6 +4,7 @@
     padding: 0;
     flex-direction: row;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 .products li {
@@ -13,6 +14,8 @@
     flex-direction: column;
     padding: 10px;
     transition: box-shadow 0.3s, opacity 1.5s 0s;
+    border-radius: 7px;
+    border: 1px solid #808080;
 }
 
 .products li:hover {
