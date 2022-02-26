@@ -37,7 +37,7 @@
     display: none;
 }
 
-@media only screen and (max-width: 650px) {
+@media only screen and (max-width: 450px) {
     .navbar {
         display: none;
     }
@@ -45,6 +45,8 @@
         display: inline-block;
     }
     .header {
-        width: 100%;
+        width: 101%;
+        margin-top: -6%;
+        padding-right: 2px;
     }
 }

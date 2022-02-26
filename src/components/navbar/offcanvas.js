@@ -8,7 +8,7 @@ const Offcanvas = () => {
 
     useEffect(() => {
         var slct = $('#menuButton')
-        slct.on('blur', function(){
+        slct.on('blur', function () {
             $('#mySidenav').css('width', '0')
             $('#main').css('margin-left', '0')
             document.getElementById("menuButton").style.transform = "rotate(0deg)";
@@ -42,14 +42,16 @@ const Offcanvas = () => {
                 <Link to="contact">Contact</Link>
             </div>
 
-            {/* <!-- Use any element to open the sidenav --> */}
-            <button id="menuButton" onClick={openNav}>
-                <img src="../../offcanvas.png" alt="offcanvas" />
-            </button>
+            <div className="offcanvasButton">
+                {/* <!-- Use any element to open the sidenav --> */}
+                <button id="menuButton" onClick={openNav}>
+                    <img src="../../offcanvas.png" alt="offcanvas" />
+                </button>
+            </div>
 
             {/* <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page --> */}
             <div id="main">
-                
+
             </div>
         </div>
     )

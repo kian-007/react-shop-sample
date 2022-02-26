@@ -2,10 +2,11 @@ import React from 'react';
 import Header from '../header/header';
 import Footer from '../footer/footer';
 import CartContextProvider from '../../contexts/cartContext';
+import './layout.css';
 
 const Layout = ({children})=>(
     <CartContextProvider>
-        <div>
+        <div className="layout">
             <Header />
             {children}
             <Footer />
