@@ -20,3 +20,12 @@
         width: 90%;
     }
 }
+
+.slideshow {
+    opacity: 0;
+    transition: 1.5s;
+}
+
+.slideshow.active {
+    opacity: 1;
+}

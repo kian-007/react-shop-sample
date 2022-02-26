@@ -1,4 +1,4 @@
-import React from "react";
+import React, {useEffect, useRef} from "react";
 import Slider from "react-slick";
 import { PROJECT_URL } from "../../config/general";
 import Image from "../images/image";
@@ -16,9 +16,15 @@ const ReactSlick = ({ item }) => {
         slidesToScroll: 1
     };
 
+    const slide = useRef(null)
+
+    useEffect(() => {
+        slide.current.classList.add("active")
+    },[])
+
 
     return (
-        <div className="slideshow">
+        <div className="slideshow" ref={slide}>
             {/* <h2> Single Item</h2> */}
             <Slider {...settings}>
                 {/* {item.map((item) =>
