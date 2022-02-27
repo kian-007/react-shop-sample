@@ -20,7 +20,7 @@
 
 .cart h4 {
     display: inline;
-    margin-right: 3px;
+    margin-right: 1px;
 }
 
 
@@ -53,6 +53,6 @@
     }
     .header .cart {
         position: relative;
-        margin: 50px 0;
+        margin: 60px 0;
     }
 }
