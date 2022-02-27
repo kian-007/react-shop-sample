@@ -14,7 +14,7 @@
     background-color: #0ee;
     /* border-radius: 4px; */
     border: 2px solid #fff;
-    color: #333;
+    color: #444;
     font-size: 15px;
 }
 
@@ -41,5 +41,9 @@
 @media only screen and (max-width: 450px) {
     .formControl {
         width: 95%;
+    }
+    .formControl input,
+    .formControl textarea {
+        font-size: 13px;
     }
 }
