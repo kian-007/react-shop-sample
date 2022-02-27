@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import PRODUCTS from '../../App/PRODUCTS.json'
-import {ProductItems, MySpinner} from '../';
-import ReactSlick from '../slideshow/slideshow';
+import {ProductItems, MySpinner, ReactSlick} from '../';
 import './products.css';
 
 

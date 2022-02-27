@@ -38,6 +38,11 @@
     outline: none;
 }
 
+.activeButtonContact button {
+    background-image: linear-gradient(to right, #77afff, purple);
+    transition: .5s;
+}
+
 @media only screen and (max-width: 450px) {
     .formControl {
         width: 95%;

@@ -11,6 +11,7 @@ const Contact = () => {
     const [description, setDescription] = useState('')
     const [errors, setErrors] = useState({})
     const inputSubjectRef = useRef(null)
+    const inputSubmitRef = useRef(null)
 
     const handleChangeInputSubject = (event) => {
         if (ValidateSubject(event.target.value)) {
@@ -51,6 +52,7 @@ const Contact = () => {
         console.log("subject", subject)
         console.log("email", email)
         console.log("description", description)
+        inputSubmitRef.current.classList.add('activeButtonContact')
     }
 
     useEffect(() => {
@@ -73,7 +75,7 @@ const Contact = () => {
                 <textarea onChange={handleChangeTextArea} placeholder="Your Request here">
                 </textarea>
             </div>
-            <div className="formControl">
+            <div className="formControl" ref={inputSubmitRef}>
                 <Button handleClick={handleSubmit}>Submit</Button>
             </div>
 
