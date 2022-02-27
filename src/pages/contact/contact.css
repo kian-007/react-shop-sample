@@ -9,7 +9,7 @@
 
 .formControl input,
 .formControl textarea {
-    width: 90%;
+    width: 100%;
     height: 30px;
     background-color: #0ee;
     /* border-radius: 4px; */
