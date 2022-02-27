@@ -12,7 +12,7 @@
     width: 90%;
     height: 30px;
     background-color: #0ee;
-    border-radius: 4px;
+    /* border-radius: 4px; */
     border: 2px solid #fff;
     color: #333;
     font-size: 15px;
@@ -29,7 +29,13 @@
 
 .formControl input:hover,
 .formControl textarea:hover {
-    border: 3px solid #3da;
+    border: 2px solid #3da;
+}
+
+.formControl input:focus,
+.formControl textarea:focus {
+    border: 1px solid rgb(0, 145, 101);
+    outline: none;
 }
 
 @media only screen and (max-width: 450px) {

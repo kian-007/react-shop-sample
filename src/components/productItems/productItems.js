@@ -3,8 +3,7 @@ import {Link} from 'react-router-dom';
 import { PROJECT_URL } from '../../config/general';
 import { CartContext } from '../../contexts/cartContext';
 import { ThemeContext } from '../../contexts/themeContext';
-import ButtonComponent from '../buttons/button';
-import Image from '../images/image.js';
+import {ButtonComponent, Image} from '../';
 import './productsItems.scss';
 
 const ProductItems = ({ item }) => {

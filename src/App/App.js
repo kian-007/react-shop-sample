@@ -1,12 +1,7 @@
 import React from 'react';
 import './App.css';
-import Layout from '../components/layout/layout';
-import Home from '../pages/home/home';
-import About from '../pages/about/about';
-import Contact from '../pages/contact/contact';
-import Blog from '../pages/blog/blog';
+import {Home, About, Contact, Blog, SingleProduct, Layout} from '../components';
 import ThemeContextProvider from '../contexts/themeContext';
-import SingleProduct from '../components/singleProduct/singleProduct';
 import {
   BrowserRouter as Router,
   Routes,
@@ -18,7 +13,6 @@ import {
 
 
 function App() {
-  // console.log("PRODUCTS", PRODUCTS);
   
   return (
     <ThemeContextProvider>
