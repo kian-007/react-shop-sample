@@ -1,39 +1,66 @@
-.navbar {
+.navbar ul {
     list-style-type: none;
     display: inline;
     width: 70%;
     padding-inline-start: 20px;
 }
 
-.navbar li {
+.navbar ul li {
     display: inline;
     padding-left: 10px;
 }
 
-.navbar button {
+.navbar ul button {
     padding: 13px;
     border: 1px solid #eee;
     border-radius: 3px;
     cursor: pointer;
 }
 
-.navbar button:hover {
+.navbar ul button:hover {
     border-bottom: 1px solid #555;
     background-color: #ddd;
     color: #444;
 }
 
+.navbar .subNavHolder {
+    height: 70px;
+    visibility: hidden;
+}
 
-/* .navbar button:focus {
-    border-bottom: 2px solid #ddd;
-} */
+.navbar .subNav {
+    display: none;
+    width: 70%;
+    overflow: hidden;
+    font-size: 13px;
+    background-color: #ddd;
+    margin: 0;
+    padding: 20px;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    box-shadow: 5px 5px 7px #aaa;
+}
+
+.navbar .subNav li {
+    padding: 10px 5px;
+}
+
+.navbar .subNav a {
+    text-decoration: none;
+    color: #111;
+    transition: color .3s;
+}
+
+.navbar .subNav a:hover {
+    color: #fff;
+}
 
 @media only screen and (max-width: 450px) {
-    .navbar li {
+    .navbar ul li {
         margin-left: -20px;
         padding: -15px;
     }
-    .navbar button {
+    .navbar ul button {
         font-size: 10px;
     }
 }

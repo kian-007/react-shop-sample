@@ -19,8 +19,8 @@ const Header = () => {
         case '/': 
             title = 'Home'
             break;
-        case '/shop': 
-            title = 'Shop'
+        case '/home': 
+            title = 'Home'
             break;
         case '/blog':
             title = 'Blog'
@@ -32,7 +32,7 @@ const Header = () => {
             title = 'Contact'
             break;
         default:  
-            title = 'Shop'
+            title = 'Home'
             break;
     }
 

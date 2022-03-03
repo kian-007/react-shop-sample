@@ -12,7 +12,7 @@ const ButtonComponent = ({
         ...props
     }) => {
         return (
-            <button onClick={handleClick}  className={`Button ${cl}`} {...props} >
+            <button onClick={handleClick}  className={`Button ${cl}`} {...props}  >
                 {children}
             </button>
 
