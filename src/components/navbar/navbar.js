@@ -5,7 +5,7 @@ import SubNav from './subNav'
 
 const Navbar = () => {
 
-    
+
 
 
     return (
@@ -17,9 +17,7 @@ const Navbar = () => {
                     </Link>
                 </li>
                 <li>
-                    <Link to="#">
-                        <button id="fantasyBtn">Fantasy</button>
-                    </Link>
+                    <button id="fantasyBtn">Fantasy</button>
                 </li>
                 <li>
                     <Link to="#">
@@ -52,7 +50,7 @@ const Navbar = () => {
                     </Link>
                 </li>
             </ul>
-            <br/>
+            <br />
             <SubNav />
         </div>
     )

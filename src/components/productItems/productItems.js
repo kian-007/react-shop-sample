@@ -35,11 +35,11 @@ const ProductItems = ({ item }) => {
     }, [])
 
     return (
-        <li className="productItems" ref={productItemsRef}>
+        <li key={item.id} className="productItems" ref={productItemsRef}>
             <Link to={`/product/${item.id}`}>
                 <h4>{item.name}</h4>
             </Link>
-            <Image imageSrc={`${PROJECT_URL}/images/${item.image}`} />
+            <Image imageSrc={`${PROJECT_URL}/images2/${item.image}`} />
             <span>{item.price}</span>
             <ButtonComponent handleClick={handleAdd} style={{color: themeValues.theme.color}} 
             cl={added? "added" : ""}>

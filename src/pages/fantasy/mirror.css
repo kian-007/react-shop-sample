@@ -1,0 +1,55 @@
+.mirrors {
+    margin: 10px 5%;
+}
+
+.mirrors {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.mirrors li {
+    margin: 10px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    transition: box-shadow 0.3s, opacity 1.5s 0s;
+    border-radius: 7px;
+    border: 1px solid #808080;
+}
+
+.mirrors li:hover {
+    color: #0077ff;
+    box-shadow: 7px 3px 25px rgba(100, 100, 100, 0.9), inset -10px -13px 25px rgba(150, 150, 150, 0.7);
+}
+
+@media only screen and (max-width: 450px) {
+    .mirrors li {
+        width: 115px;
+    }
+}
+
+.placeholder {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+@media only screen and (max-width: 450px) {
+    .placeholder {
+        display: none;
+    }
+}
+
+
+/* .mirrorItems {
+    opacity: 0;
+}
+
+.mirrorItems.visible {
+    opacity: 1;
+} */

@@ -10,6 +10,8 @@ import { PROJECT_URL } from '../../config/general';
 
 const SingleProduct = () => {
     const { id } = useParams();
+    const params = useParams();
+    console.log("params2", params);
     const product = PRODUCTS.find((item) => item.id === id);
     const singleProductRef = useRef(null);
 
