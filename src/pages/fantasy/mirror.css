@@ -19,12 +19,13 @@
     padding: 10px;
     transition: box-shadow 0.3s, opacity 1.5s 0s;
     border-radius: 7px;
-    border: 1px solid #808080;
+    border: 1px solid #eee;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
 }
 
 .mirrors li:hover {
     color: #0077ff;
-    box-shadow: 7px 3px 25px rgba(100, 100, 100, 0.9), inset -10px -13px 25px rgba(150, 150, 150, 0.7);
+    box-shadow: rgb(38, 57, 77) 0px 22px 22px 0px;
 }
 
 @media only screen and (max-width: 450px) {
