@@ -10,11 +10,11 @@ const Offcanvas = () => {
         var slct = $('#menuButton')
         slct.on({
             'blur': function () {
-                $('#mySidenav').css('width', '0')
-                $('#main').css('margin-left', '0')
-                document.getElementById("menuButton").style.transform = "rotate(0deg)";
-                // document.body.style.backgroundColor = "white";
-                document.getElementById("mySidenav").classList.remove('open')
+                // $('#mySidenav').css('width', '0')
+                // $('#main').css('margin-left', '0')
+                // document.getElementById("menuButton").style.transform = "rotate(0deg)";
+                // // document.body.style.backgroundColor = "white";
+                // document.getElementById("mySidenav").classList.remove('open')
             },
             'click': function () {
                 $('#mySidenav').toggleClass('open')
@@ -26,37 +26,91 @@ const Offcanvas = () => {
                     document.getElementById("mySidenav").style.width = "0";
                     document.getElementById("main").style.marginLeft = "0";
                     document.getElementById("menuButton").style.transform = "rotate(0deg)";
+                    $('.subSideNav').hide(200)
+                    $('.subCategory').hide(200)
                 }
             }
         })
+
+        $('a').not('#categories, .subSideNav > li > a').on('focus', function () {
+            $('#mySidenav').css('width', '0')
+            $('#main').css('margin-left', '0')
+            document.getElementById("menuButton").style.transform = "rotate(0deg)";
+            document.getElementById("mySidenav").classList.remove('open')
+            $('.subSideNav').hide(200)
+            $('.subCategory').hide(200)
+        })
+
+        $('#categories').on('click', function () {
+            $(this).next('ul').slideToggle()
+        })
+
+        $('#categories').next('.subSideNav').find('li').on('click', function () {
+            $(this).find('.subCategory').toggleClass('current')
+            $(this).find('.subCategory').slideToggle()
+            $('.subCategory').not('.current').slideUp()
+            $(this).find('.subCategory').removeClass('current')
+        })
+
     }, [])
 
-    /* Set the width of the side navigation to 250px and the left margin of the page content to 250px */
-    // function openNav() {
-    //     document.getElementById("mySidenav").style.width = "250px";
-    //     document.getElementById("main").style.marginLeft = "250px";
-    //     document.getElementById("menuButton").style.transform = "rotate(90deg)";
-    //     // document.body.style.backgroundColor = "rgba(0,0,0,0.4)";
-    // }
-    /* Set the width of the side navigation to 0 and the left margin of the page content to 0 */
-    // function closeNav() {
-
-    //     document.getElementById("mySidenav").style.width = "0";
-    //     document.getElementById("main").style.marginLeft = "0";
-    //     document.getElementById("menuButton").style.transform = "rotate(0deg)";
-    //     // document.body.style.backgroundColor = "white";
-    //     console.log("close")
-    // }
 
 
     return (
         <div className="offcanvas">
             <div id="mySidenav" className="sidenav">
+                <ul>
+                    <li>
+                        <Link to="/home">Home</Link>
+                    </li>
+                    <li>
+                        <Link to="#" id="categories">Categories</Link>
+                        <ul className="subSideNav">
+                            <li>
+                                <Link to="#">Fantasy</Link>
+                                <ul className="subCategory">
+                                    <li><Link to="/fantasy/mirror">Mirror</Link></li>
+                                    <li><Link to="#">2</Link></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <Link to="#">Skin</Link>
+                                <ul className="subCategory">
+                                    <li><Link to="#">3</Link></li>
+                                    <li><Link to="#">4</Link></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <Link to="#">Beauty</Link>
+                                <ul className="subCategory">
+                                    <li><Link to="#">5</Link></li>
+                                    <li><Link to="#">6</Link></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <Link to="#">Hair</Link>
+                                <ul className="subCategory">
+                                    <li><Link to="#">7</Link></li>
+                                    <li><Link to="#">8</Link></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                    <li>
+                        <Link to="/blog">Blog</Link>
+                    </li>
+                    <li>
+                        <Link to="about">About</Link>
+                    </li>
+                    <li>
+                        <Link to="contact">Contact</Link>
+                    </li>
+                </ul>
                 {/* <Link to="#" className="closebtn" onClick={closeNav}>&times;</Link> */}
-                <Link to="/shop">Shop</Link>
-                <Link to="/blog">Blog</Link>
-                <Link to="about">About</Link>
-                <Link to="contact">Contact</Link>
+
+
+
+
             </div>
 
             <div className="offcanvasButtonDiv">

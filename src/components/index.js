@@ -1,3 +1,4 @@
+//pages
 export {default as Home} from '../pages/home/home'
 export {default as About} from '../pages/about/about'
 export {default as Contact} from '../pages/contact/contact'
@@ -5,6 +6,8 @@ export {default as Blog} from '../pages/blog/blog'
 export {default as Mirror} from '../pages/fantasy/mirror'
 export {default as ShowSection} from '../pages/showSection/showSection'
 export {default as Beauty1} from '../pages/beauty/beauty1'
+export {default as Error404} from '../pages/error404/error404'
+//components
 export {default as SingleProduct} from './singleProduct/singleProduct'
 export {default as Layout} from './layout/layout'
 export {default as ButtonComponent} from './buttons/button'
