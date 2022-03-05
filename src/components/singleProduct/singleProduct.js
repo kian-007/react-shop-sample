@@ -10,8 +10,6 @@ import { PROJECT_URL } from '../../config/general';
 
 const SingleProduct = () => {
     const { id } = useParams();
-    const params = useParams();
-    console.log("params2", params);
     const product = PRODUCTS.find((item) => item.id === id);
     const singleProductRef = useRef(null);
 
@@ -21,7 +19,7 @@ const SingleProduct = () => {
 
     return (
         <div className="singleProduct" ref={singleProductRef}>
-            <Image myid="singleImg" imageSrc={`${PROJECT_URL}/images/${product.image}`} />
+            <Image myid="singleImg" imageSrc={`${PROJECT_URL}/images2/${product.image}`} />
             <div className="info">
                 <div>
                     <h3>Name: </h3>
