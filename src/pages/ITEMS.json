@@ -56,45 +56,31 @@
                     "image": "mir13.jpg"
                 }
             ]
-        },
-        "fantasy2": {
-
-            "name": "fantasy2",
-            "price": 18,
-            "items": [{
-                    "id": "b9ce003b-c9e3-433b-b715-78f35f379ce7",
-                    "image": "mir1.jpg"
-                },
-                {
-                    "id": "b0a53557-844c-4132-baf6-bd5ede666865",
-                    "image": "mir2.jpg"
-                },
-                {
-                    "id": "cb08e432-242f-4140-b3f3-b7d51e1f7540",
-                    "image": "mir14.jpg"
-                }
-            ]
         }
     },
-    "Beauty": {
-        "beauty1": {
-            "name": "beauty1",
-            "price": 200,
+    "Skin": {
+        "handcream": {
+            "name": "handcream",
+            "price": 20,
             "items": [{
-                    "id": "b9ce003b-c9e3-433b-b715-78f35f379ce7",
-                    "image": "mir1.jpg"
+                    "id": "b9ce0957-c9e3-433b-b715-78f35f379ce7",
+                    "image": "mrtb44.jpg"
                 },
                 {
-                    "id": "b0a53557-844c-4132-baf6-bd5ede666865",
-                    "image": "mir2.jpg"
+                    "id": "b0a53999-844c-4132-baf6-bd5ede666865",
+                    "image": "mrtb55.jpg"
                 },
                 {
-                    "id": "cb08e432-242f-4140-b3f3-b7d51e1f7540",
-                    "image": "mir14.jpg"
+                    "id": "cb08e477-242f-4140-b3f3-b7d51e1f7540",
+                    "image": "mrtb66.jpg"
                 },
                 {
-                    "id": "cb08e432-242f-4140-b3f3-b7d51e1f7540",
-                    "image": "mir14.jpg"
+                    "id": "cb08e185-242f-4140-b3f3-b7d51e1f7540",
+                    "image": "mrtb77.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-4140-b3f3-b7d51e1f7540",
+                    "image": "mrtb88.jpg"
                 }
             ]
         }

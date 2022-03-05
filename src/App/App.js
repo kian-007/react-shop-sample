@@ -17,6 +17,7 @@ function App() {
   const categories = CATEGORY
 
 
+
   return (
     <ThemeContextProvider>
       <div className="App">

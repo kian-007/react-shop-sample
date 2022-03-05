@@ -1,4 +1,4 @@
-import React, {useEffect, useRef} from 'react';
+import React, { useEffect, useRef } from 'react';
 import ITEMS from '../ITEMS.json';
 import { useParams } from 'react-router-dom';
 import './mirror.css';
@@ -16,17 +16,15 @@ const Mirror = () => {
 
     return (
         <div>
-            {section === "mirror" ? (
-                <ul className="mirrors">
-                    {items.map(category => (
-                        category.Fantasy.mirror.items.map(item => (
-                            <li key={item.id} className="mirrorItems" ref={mirrorItemsRef}>
-                                <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
-                            </li>
-                        ))
-                    ))}
-                </ul>
-            ) : ""}
+            <ul className="mirrors">
+                {items.map(category => (
+                    category.Fantasy.mirror.items.map(item => (
+                        <li key={item.id} className="mirrorItems" ref={mirrorItemsRef}>
+                            <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
+                        </li>
+                    ))
+                ))}
+            </ul>
         </div>
     );
 }

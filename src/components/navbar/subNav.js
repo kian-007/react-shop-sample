@@ -52,23 +52,10 @@ const SubNav = () => {
             }
         })
 
-        // $('.close').on(
-        //     'click', () => { $('#hair').fadeOut(250) }
-        // )
-
     }, [])
 
     return (
         <div className="subNavHolder">
-            {/* {categories.map(category => (
-                <ul className="subNav mySubNav" id={category.title}>
-                    {category.section.map((sec) => (
-                        <li><Link to={`/${category.title}/${sec}`} >{sec}</Link></li>
-                    ))}
-                </ul>
-            ))} */}
-
-
             {categories.map(category => (
                 <ul className="subNav mySubNav" id={category.title}>
                     {category.section.map((sec) => (
