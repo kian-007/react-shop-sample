@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
-import { Image } from '../../components';
-import { PROJECT_URL } from '../../config/general';
+import { Image } from '../../../components';
+import { PROJECT_URL } from '../../../config/general';
 
 
 const HandCreamItems = ({item}) => {
@@ -12,7 +12,7 @@ const HandCreamItems = ({item}) => {
 
     return (
         <li key={item.id} className="handCreamItems" ref={handCreamItemsRef}>
-            <Image myid="handCreamImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
+            <Image myid="handCreamImage" imageSrc={`${PROJECT_URL}/images/skin/${item.image}`} />
         </li>
     );
 }

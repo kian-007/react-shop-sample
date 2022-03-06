@@ -1,17 +1,17 @@
 [{
         "title": "fantasy",
-        "section": ["mirror", "fantasy2", "fantasy3", "fantasy4"]
+        "section": ["Mirror"]
     },
     {
         "title": "skin",
-        "section": ["handcream", "skin2", "skin3", "skin4"]
+        "section": ["HandCream", "FaceBrush"]
     },
     {
         "title": "beauty",
-        "section": ["beauty1", "beauty2", "beauty3", "beauty4"]
+        "section": ["Bag", "beauty2", "beauty3", "beauty4"]
     },
     {
         "title": "hair",
-        "section": ["hair1", "hair2", "hair3", "hair4"]
+        "section": []
     }
 ]

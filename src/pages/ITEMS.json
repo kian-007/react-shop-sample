@@ -83,6 +83,58 @@
                     "image": "mrtb88.jpg"
                 }
             ]
+        },
+        "facebrush": {
+            "name": "facebrush",
+            "price": 48,
+            "items": [{
+                    "id": "b9ce0957-c9e3-433b-jj44-78f35f379ce7",
+                    "image": "brush2.jpg"
+                },
+                {
+                    "id": "b0a53999-844c-4132-02bf-bd5ede666865",
+                    "image": "brush3.jpg"
+                },
+                {
+                    "id": "cb08e477-242f-4140-ed9b-b7d51e1f7540",
+                    "image": "brush5.jpg"
+                },
+                {
+                    "id": "cb08e185-242f-4140-93g7-b7d51e1f7540",
+                    "image": "brush6.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-4140-84bf-b7d51e1f7540",
+                    "image": "brush7.jpg"
+                }
+            ]
+        }
+    },
+    "Beauty": {
+        "bag": {
+            "name": "bag",
+            "price": 40,
+            "items": [{
+                    "id": "b9ce0957-c9e3-j1xn-b715-78f35f379ce7",
+                    "image": "bags1.jpg"
+                },
+                {
+                    "id": "b0a53999-844c-493f-baf6-bd5ede666865",
+                    "image": "bags2.jpg"
+                },
+                {
+                    "id": "cb08e477-242f-03jv-b3f3-b7d51e1f7540",
+                    "image": "abag1.jpg"
+                },
+                {
+                    "id": "cb08e185-242f-94jj-b3f3-b7d51e1f7540",
+                    "image": "abag2.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-j29s-b3f3-b7d51e1f7540",
+                    "image": "abag3.jpg"
+                }
+            ]
         }
     }
 }]
