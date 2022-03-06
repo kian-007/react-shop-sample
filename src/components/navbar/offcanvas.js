@@ -69,20 +69,20 @@ const Offcanvas = () => {
                             <li>
                                 <Link to="#">Fantasy</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="/fantasy/mirror">Mirror</Link></li>
+                                    <li><Link to="/fantasy/Mirror">Mirror</Link></li>
                                 </ul>
                             </li>
                             <li>
                                 <Link to="#">Skin</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="/skin/handcream">HandCream</Link></li>
-                                    <li><Link to="/skin/facebrush">FaceBrush</Link></li>
+                                    <li><Link to="/skin/HandCream">HandCream</Link></li>
+                                    <li><Link to="/skin/FaceBrush">FaceBrush</Link></li>
                                 </ul>
                             </li>
                             <li>
                                 <Link to="#">Beauty</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="/beauty/bag">Bag</Link></li>
+                                    <li><Link to="/beauty/Bag">Bag</Link></li>
                                     <li><Link to="#">6</Link></li>
                                     <li><Link to="#">6</Link></li>
                                     <li><Link to="#">6</Link></li>
@@ -101,10 +101,10 @@ const Offcanvas = () => {
                         <Link to="/blog">Blog</Link>
                     </li>
                     <li>
-                        <Link to="/about">About</Link>
+                        <Link to="about">About</Link>
                     </li>
                     <li>
-                        <Link to="/contact">Contact</Link>
+                        <Link to="contact">Contact</Link>
                     </li>
                 </ul>
                 {/* <Link to="#" className="closebtn" onClick={closeNav}>&times;</Link> */}
