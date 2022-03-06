@@ -60,7 +60,7 @@ const Contact = () => {
     }, [])
 
     return (
-        <div className="contact">
+        <div className="contact container">
             <div className="formControl">
                 <input ref={inputSubjectRef} onChange={handleChangeInputSubject} type="text" placeholder="Subject" />
                 <br />

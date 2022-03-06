@@ -53,6 +53,8 @@ const Offcanvas = () => {
             $(this).find('.subCategory').removeClass('current')
         })
 
+        
+
     }, [])
 
 
@@ -66,7 +68,7 @@ const Offcanvas = () => {
                     </li>
                     <li>
                         <Link to="#" id="categories">Categories</Link>
-                        <SubOffcanvas />
+                        <SubOffcanvas />     {/* <!-- contains subUls and subCategories --> */}
                     </li>
                     <li>
                         <Link to="/blog">Blog</Link>

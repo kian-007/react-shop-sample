@@ -41,7 +41,7 @@ const Blog = () => {
     console.log('pagesCount', pagesCount)
 
     return (
-        <div className="blog">
+        <div className="blog container">
             {/* <Button handleClick={handleLoadPosts}>
                 {loading? 'Loading': 'Load Posts into State'}
             </Button> */}

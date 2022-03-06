@@ -4,7 +4,7 @@ import './about.css';
 
 
 const About =()=>(
-    <div className="about">
+    <div className="about container">
         About us <br/>
         <CountDown />
     </div>

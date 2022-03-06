@@ -7,7 +7,7 @@ const ShowSection = () => {
     const { section } = useParams()
 
     return (
-        <div>
+        <div className="container ShowSection">
             {/* <Error404 /> */}
             {section === "Mirror" ? (
                 <Mirror />

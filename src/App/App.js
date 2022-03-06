@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import './App.css';
 import { Home, About, Contact, Blog, SingleProduct, Layout, Mirror, Beauty1, ShowSection } from '../components';
 import ThemeContextProvider from '../contexts/themeContext';
@@ -8,13 +8,22 @@ import {
   Route,
 } from 'react-router-dom';
 import CATEGORY from '../components/navbar/CATEGORYS.json'
-
-
+import $ from 'jquery';
 
 
 
 function App() {
   const categories = CATEGORY
+
+  useEffect(() => {
+    $(".container").not('.offcanvas, #menuButton').on('click', function () {
+      $('#mySidenav').css('width', '0')
+      $('#main').css('margin-left', '0')
+      document.getElementById("menuButton").style.transform = "rotate(0deg)";
+      document.getElementById("mySidenav").classList.remove('open')
+      // $(this).css('background-color', "black")
+    })
+  }, [])
 
 
 

@@ -8,7 +8,7 @@ const Bag = () => {
     
 
     return (
-        <div>
+        <div className="container">
             <ul className="bags">
                 {items.map(category => (
                     category.Beauty.bag.items.map(item => (

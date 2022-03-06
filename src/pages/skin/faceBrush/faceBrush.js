@@ -7,7 +7,7 @@ const FaceBrush = () => {
     const items = ITEMS
 
     return (
-        <div>
+        <div className="container">
             <ul className="facebrushes">
                 {items.map(category => (
                     category.Skin.facebrush.items.map(item => (

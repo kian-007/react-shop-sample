@@ -4,7 +4,7 @@ import './home.css';
 
 
 const Home =()=>(
-    <div className="home">
+    <div className="home container">
         <Products />
     </div>
 )
