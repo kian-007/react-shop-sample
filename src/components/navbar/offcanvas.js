@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import './offcanvas.css';
+import SubOffcanvas from './subOffcanvas';
 import $ from 'jquery';
 
 
@@ -65,37 +66,7 @@ const Offcanvas = () => {
                     </li>
                     <li>
                         <Link to="#" id="categories">Categories</Link>
-                        <ul className="subSideNav">
-                            <li>
-                                <Link to="#">Fantasy</Link>
-                                <ul className="subCategory">
-                                    <li><Link to="/fantasy/Mirror">Mirror</Link></li>
-                                </ul>
-                            </li>
-                            <li>
-                                <Link to="#">Skin</Link>
-                                <ul className="subCategory">
-                                    <li><Link to="/skin/HandCream">HandCream</Link></li>
-                                    <li><Link to="/skin/FaceBrush">FaceBrush</Link></li>
-                                </ul>
-                            </li>
-                            <li>
-                                <Link to="#">Beauty</Link>
-                                <ul className="subCategory">
-                                    <li><Link to="/beauty/Bag">Bag</Link></li>
-                                    <li><Link to="#">6</Link></li>
-                                    <li><Link to="#">6</Link></li>
-                                    <li><Link to="#">6</Link></li>
-                                </ul>
-                            </li>
-                            <li>
-                                <Link to="#">Hair</Link>
-                                <ul className="subCategory">
-                                    <li><Link to="#">7</Link></li>
-                                    <li><Link to="#">7</Link></li>
-                                </ul>
-                            </li>
-                        </ul>
+                        <SubOffcanvas />
                     </li>
                     <li>
                         <Link to="/blog">Blog</Link>

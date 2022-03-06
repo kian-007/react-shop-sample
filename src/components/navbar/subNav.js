@@ -1,12 +1,12 @@
 import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import CATEGORYS from './CATEGORYS.json';
+import CATEGORIES from './CATEGORYS.json';
 import $ from 'jquery';
 import { MdOutlineClose } from "react-icons/md";
 
 
 const SubNav = () => {
-    const categories = CATEGORYS;
+    const categories = CATEGORIES;
 
     useEffect(() => {
         $('#fantasyBtn').on({
