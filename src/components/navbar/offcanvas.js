@@ -70,28 +70,29 @@ const Offcanvas = () => {
                                 <Link to="#">Fantasy</Link>
                                 <ul className="subCategory">
                                     <li><Link to="/fantasy/mirror">Mirror</Link></li>
-                                    <li><Link to="#">2</Link></li>
                                 </ul>
                             </li>
                             <li>
                                 <Link to="#">Skin</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="#">3</Link></li>
-                                    <li><Link to="#">4</Link></li>
+                                    <li><Link to="/skin/HandCream">HandCream</Link></li>
+                                    <li><Link to="/skin/FaceBrush">FaceBrush</Link></li>
                                 </ul>
                             </li>
                             <li>
                                 <Link to="#">Beauty</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="#">5</Link></li>
+                                    <li><Link to="/beauty/Bag">Bag</Link></li>
+                                    <li><Link to="#">6</Link></li>
+                                    <li><Link to="#">6</Link></li>
                                     <li><Link to="#">6</Link></li>
                                 </ul>
                             </li>
                             <li>
                                 <Link to="#">Hair</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="#">7</Link></li>
-                                    <li><Link to="#">8</Link></li>
+                                    <li><Link to="#"></Link></li>
+                                    <li><Link to="#"></Link></li>
                                 </ul>
                             </li>
                         </ul>
