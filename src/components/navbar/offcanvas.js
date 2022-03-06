@@ -69,7 +69,7 @@ const Offcanvas = () => {
                             <li>
                                 <Link to="#">Fantasy</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="/fantasy/mirror">Mirror</Link></li>
+                                    <li><Link to="/fantasy/Mirror">Mirror</Link></li>
                                 </ul>
                             </li>
                             <li>
@@ -91,8 +91,8 @@ const Offcanvas = () => {
                             <li>
                                 <Link to="#">Hair</Link>
                                 <ul className="subCategory">
-                                    <li><Link to="#"></Link></li>
-                                    <li><Link to="#"></Link></li>
+                                    <li><Link to="#">7</Link></li>
+                                    <li><Link to="#">7</Link></li>
                                 </ul>
                             </li>
                         </ul>
@@ -101,10 +101,10 @@ const Offcanvas = () => {
                         <Link to="/blog">Blog</Link>
                     </li>
                     <li>
-                        <Link to="about">About</Link>
+                        <Link to="/about">About</Link>
                     </li>
                     <li>
-                        <Link to="contact">Contact</Link>
+                        <Link to="/contact">Contact</Link>
                     </li>
                 </ul>
                 {/* <Link to="#" className="closebtn" onClick={closeNav}>&times;</Link> */}
