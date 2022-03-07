@@ -64,6 +64,13 @@
             "price": 20,
             "items": [{
                     "id": "b9ce0957-c9e3-433b-b715-78f35f379ce7",
+                    "image": "ax1.jpg"
+                }, {
+                    "id": "b9ce0957-c9e3-433b-b715-78f35f379ce7",
+                    "image": "mrtb99.jpg"
+                },
+                {
+                    "id": "b9ce0957-c9e3-433b-b715-78f35f379ce7",
                     "image": "mrtb44.jpg"
                 },
                 {
@@ -88,6 +95,14 @@
             "name": "facebrush",
             "price": 48,
             "items": [{
+                    "id": "cb08e185-242f-4140-93g7-b7d51e1f7540",
+                    "image": "facebrush1.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-4140-84bf-b7d51e1f7540",
+                    "image": "brush4.jpg"
+                },
+                {
                     "id": "b9ce0957-c9e3-433b-jj44-78f35f379ce7",
                     "image": "brush2.jpg"
                 },
@@ -133,6 +148,72 @@
                 {
                     "id": "cb08e360-242f-j29s-b3f3-b7d51e1f7540",
                     "image": "abag3.jpg"
+                }
+            ]
+        },
+        "rimmel": {
+            "name": "rimmel",
+            "price": 60,
+            "items": [{
+                    "id": "b9ce0957-c9e3-j1xn-b715-78f35f3jd82b",
+                    "image": "rimmel7.jpg"
+                },
+                {
+                    "id": "b0a53999-844c-493f-baf6-bd5ede6arq98",
+                    "image": "rimmel5.jpg"
+                },
+                {
+                    "id": "cb08e477-242f-03jv-b3f3-b7d51e1bbcl3",
+                    "image": "rimmel4.jpg"
+                },
+                {
+                    "id": "cb08e185-242f-94jj-b3f3-b7d51e1ppp3d",
+                    "image": "rimmel1.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-j29s-b3f3-b7d51e1bx012",
+                    "image": "rimmel2.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-j29s-b3f3-b7d51e100xhw",
+                    "image": "rimmel3.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-j29s-b3f3-b7d51e1bx012",
+                    "image": "rimmel6.jpg"
+                },
+                {
+                    "id": "cb08e360-242f-j29s-b3f3-b7d51e100xhw",
+                    "image": "rimmel8.jpg"
+                }
+            ]
+        },
+        "lamplipgloss": {
+            "name": "lamplipgloss",
+            "price": 23,
+            "items": [{
+                    "id": "q2e8e360-242f-j29s-b3f3-b7d51e100xhw",
+                    "image": "lamp6.jpg"
+                },
+                {
+                    "id": "d6he0957-c9e3-j1xn-b715-78f35f3jd82b",
+                    "image": "lamp1.jpg"
+                },
+                {
+                    "id": "d9m53999-844c-493f-baf6-bd5ede6arq98",
+                    "image": "lamp2.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1bbcl3",
+                    "image": "lamp3.jpg"
+                },
+                {
+                    "id": "t9t8e185-242f-94jj-b3f3-b7d51e1ppp3d",
+                    "image": "lamp4.jpg"
+                },
+                {
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1bx012",
+                    "image": "lamp5.jpg"
                 }
             ]
         }
