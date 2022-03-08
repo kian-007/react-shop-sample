@@ -216,6 +216,75 @@
                     "image": "lamp5.jpg"
                 }
             ]
+        },
+        "capsullipgloss": {
+            "name": "capsullipgloss",
+            "price": 20,
+            "items": [{
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1jd93h",
+                    "image": "capsul7.jpg"
+                }, {
+                    "id": "q2e8e360-242f-j29s-b3f3-b7d51e1kkdn3",
+                    "image": "capsul1.jpg"
+                },
+                {
+                    "id": "d6he0957-c9e3-j1xn-b715-78f35f3md9n4",
+                    "image": "capsul2.jpg"
+                },
+                {
+                    "id": "d9m53999-844c-493f-baf6-bd5ede639g44",
+                    "image": "capsul3.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "capsul4.jpg"
+                },
+                {
+                    "id": "t9t8e185-242f-94jj-b3f3-b7d51e1jd93n",
+                    "image": "capsul5.jpg"
+                },
+                {
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1dj49v",
+                    "image": "capsul6.jpg"
+                }
+            ]
+        },
+        "fruitlipbalm": {
+            "name": "fruitlipbalm",
+            "price": 27,
+            "items": [{
+                    "id": "t9t8e185-242f-94jj-b3f3-b7d51e1jd93n",
+                    "image": "balmbastani1.jpg"
+                },
+                {
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1dj49v",
+                    "image": "balmbastani2.jpg"
+                },
+                {
+                    "id": "t9t8e185-242f-94jj-b3f3-b7d51e1jd93n",
+                    "image": "balmbastani3.jpg"
+                },
+                {
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1dj49v",
+                    "image": "balmbastani4.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "balmbastani7.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "balmbastani8.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "balmbastani9.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "balmbastani10.jpg"
+                }
+            ]
         }
     }
 }]
