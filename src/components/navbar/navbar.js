@@ -2,37 +2,38 @@ import React, { useEffect } from 'react';
 import './navbar.css';
 import { Link } from 'react-router-dom';
 import SubNav from './subNav'
+import CATEGORIES from './CATEGORYS.json';
+import { MdShoppingCart } from "react-icons/md";
 
-const Navbar = () => {
-
-
-
+const Navbar = ({carts}) => {
+    const categories = CATEGORIES;
 
     return (
         <div className="navbar">
-            <ul>
+            <ul id="navbarcontent">
                 <li>
                     <Link to="/home">
                         <button>Home</button>
                     </Link>
                 </li>
-                <li>
-                    <button id="fantasyBtn">Fantasy</button>
-                </li>
-                <li>
-                    <Link to="#">
-                        <button id="skinBtn">Skin</button>
+                <li id="shopbtn">
+                    <Link to="/shop">
+                        <button>Shop</button>
                     </Link>
-                </li>
-                <li>
-                    <Link to="#">
-                        <button id="beautyBtn">Beauty</button>
-                    </Link>
-                </li>
-                <li>
-                    <Link to="#">
-                        <button id="hairBtn">hair</button>
-                    </Link>
+                    <ul id="shoplist">
+                        {categories.map(category => (
+                            <li>
+                                <ul className="subNav mySubNav" id={category.title}>
+                                    <button id={`${category.title}Btn`}>{category.title}</button>
+                                    {category.section.map((sec) => (
+                                        <li><Link to={`shop/${category.title}/${sec}`} >{sec}</Link></li>
+                                    ))}
+                                </ul>
+                            </li>
+                        ))}
+
+
+                    </ul>
                 </li>
                 <li>
                     <Link to="/blog">
@@ -48,6 +49,13 @@ const Navbar = () => {
                     <Link to="/contact">
                         <button>Contact</button>
                     </Link>
+                </li>
+                <li>
+                    <div className="cart">
+                        <h4>{carts.length}</h4>
+                        <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />
+                        {/* <img src="../../cart_icon.png" alt="cart_icon"/> */}
+                    </div>
                 </li>
             </ul>
             <br />

@@ -38,7 +38,7 @@ function App() {
               <Route path="/product/:id" element={<SingleProduct />} />
               {categories.map((category) => (
                 category.section.map((sec) => (
-                  <Route path={`/${category.title}/:section`} element={<ShowSection />} />
+                  <Route path={`shop/${category.title}/:section`} element={<ShowSection />} />
                 ))
               ))}
               <Route path="/blog" element={<Blog />} />

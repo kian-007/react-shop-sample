@@ -3,25 +3,15 @@
     width: 90%;
     border-top: 2px solid #aaa;
     border-bottom: 1px solid #ccc;
-    background-color: #eee;
+    background-color: #fff;
     padding-bottom: 15px;
     overflow: hidden;
+    min-height: 350px;
 }
 
 .header h3 {
     margin: 50px 50px;
     color: #333;
-}
-
-.cart {
-    float: right;
-    width: 50px;
-    margin: 10px 13px;
-}
-
-.cart h4 {
-    display: inline;
-    margin-right: 1px;
 }
 
 
@@ -50,10 +40,9 @@
         margin-top: -6%;
         padding-right: 2px;
         box-shadow: 0px 2px 5px #aaa;
-        ;
     }
     .header .cart {
         position: relative;
-        margin: 60px 0;
+        margin: 30px 0;
     }
 }
