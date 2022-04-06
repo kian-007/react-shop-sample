@@ -285,6 +285,35 @@
                     "image": "balmbastani10.jpg"
                 }
             ]
+        },
+        "fantasybrush": {
+            "name": "fantasybrush",
+            "price": 60,
+            "items": [{
+                    "id": "t9t8e185-242f-94jj-b3f3-b7d51e1jd93n",
+                    "image": "newbrush.jpg"
+                },
+                {
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1dj49v",
+                    "image": "newbrush2.jpg"
+                },
+                {
+                    "id": "t9t8e185-242f-94jj-b3f3-b7d51e1jd93n",
+                    "image": "cbrush5.jpg"
+                },
+                {
+                    "id": "l9l8e360-242f-j29s-b3f3-b7d51e1dj49v",
+                    "image": "bbrushes.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "nbrush5.jpg"
+                },
+                {
+                    "id": "m2z8e477-242f-03jv-b3f3-b7d51e1dj39x",
+                    "image": "abrush5.jpg"
+                }
+            ]
         }
     }
 }]
