@@ -14,7 +14,7 @@ const SubOffcanvas = () => {
                         <Link to="#">{category.title}</Link>
                         <ul className="subCategory">
                             {category.section.map((sec) => (
-                                <li><Link to={`/${category.title}/${sec}`}>{sec}</Link></li>
+                                <li><Link to={`shop/${category.title}/${sec}`}>{sec}</Link></li>
                             ))}
                         </ul>
                     </li>
