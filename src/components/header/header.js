@@ -39,7 +39,7 @@ const Header = () => {
     window.onscroll = function () { scrollFunction() };
 
     function scrollFunction() {
-        if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
+        if (document.body.scrollTop > 70 || document.documentElement.scrollTop > 70) {
             document.getElementById("nav").style.position = "fixed";
             document.getElementById("nav").style.padding = "0px 600px";
             document.getElementById("nav").style.paddingTop = "15px";
