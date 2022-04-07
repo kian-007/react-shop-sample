@@ -93,6 +93,7 @@
     position: absolute;
     max-height: 60px;
     z-index: 1;
+    box-shadow: 5px 5px 15px -5px #555;
     transition: all .5s;
 }
 
