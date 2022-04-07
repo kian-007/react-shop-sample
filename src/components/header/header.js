@@ -41,8 +41,8 @@ const Header = () => {
         if (document.body.scrollTop > 70 || document.documentElement.scrollTop > 70) {
             document.getElementById("nav").style.position = "fixed";
             document.getElementById("nav").style.padding = "0px 600px";
-            document.getElementById("nav").style.paddingTop = "15px";
-            document.getElementById("nav").style.margin = "-9px";
+            document.getElementById("nav").style.paddingTop = "20px";
+            document.getElementById("nav").style.margin = "-20px";
             document.getElementById("navbarcontent").style.justifyContent = "flex-end";
             document.getElementById("nav").style.zIndex = "1";
             

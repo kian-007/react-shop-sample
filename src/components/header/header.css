@@ -4,7 +4,8 @@
     border-top: 2px solid #aaa;
     border-bottom: 1px solid #ccc;
     background-color: #fff;
-    padding-bottom: 15px;
+    /* padding-bottom: 15px; */
+    padding: 10px;
     /* overflow: hidden; */
     min-height: 400px;
     /* background: url('/public/girls.jpg'); */
