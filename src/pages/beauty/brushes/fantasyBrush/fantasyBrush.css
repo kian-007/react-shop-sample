@@ -1,5 +1,5 @@
 .fantasyBrushes {
-    margin: 10px 5%;
+    margin: 45px 5%;
 }
 
 .fantasyBrushes {
@@ -13,7 +13,7 @@
 
 .fantasyBrushes li {
     margin: 10px;
-    width: 200px;
+    width: 270px;
     display: flex;
     flex-direction: column;
     padding: 10px;
