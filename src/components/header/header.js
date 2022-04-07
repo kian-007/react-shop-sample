@@ -62,12 +62,12 @@ const Header = () => {
             document.getElementById("obd").style.position = "fixed";
             document.getElementById("obd").style.backgroundColor = "#eee";
             document.getElementById("obd").style.padding = "10px 130px";
-            document.getElementById("ooff").style.marginTop = "15px";
+            document.getElementById("ooff").style.marginTop = "11px";
         } else {
             document.getElementById("obd").style.display = "absolute";
             document.getElementById("obd").style.backgroundColor = "rgba(255, 157, 157, 0.5)";
             document.getElementById("obd").style.padding = "0px 0px";
-            document.getElementById("ooff").style.marginTop = "42px";
+            document.getElementById("ooff").style.marginTop = "45px";
         }
     }
 
