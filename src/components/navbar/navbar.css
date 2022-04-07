@@ -1,6 +1,6 @@
 .navbar {
     background-color: #eee;
-    margin: 0 30%;
+    margin: 30px 30%;
 }
 
 #navbarcontent {
@@ -16,7 +16,7 @@
 
 .navbar ul li {
     display: inline;
-    padding-left: 10px;
+    padding-left: 0px;
 }
 
 .navbar ul button {
@@ -45,9 +45,8 @@
     width: 70%;
     overflow: hidden;
     font-size: 13px;
-    /* background-color: #444; */
     margin: 0;
-    padding: 20px;
+    padding: 13px;
     border-top-left-radius: 10px;
     border-bottom-right-radius: 10px;
     /* box-shadow: 3px 3px 5px #bbb; */
@@ -83,6 +82,7 @@
     position: absolute;
     width: auto;
     /* overflow: hidden; */
+    max-height: 285px;
 }
 
 .cart {

@@ -1,4 +1,4 @@
-import React,{useContext} from 'react';
+import React, { useContext } from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
@@ -10,16 +10,16 @@ import Offcanvas from '../navbar/offcanvas';
 const Header = () => {
     // let location = useLocation();
     // console.log("location", location);
-    let {pathname} = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
-    const {carts} = useContext(CartContext)
+    let { pathname } = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
+    const { carts } = useContext(CartContext)
     console.log("carts", carts)
 
     let title = "";
-    switch(pathname) {
-        case '/': 
+    switch (pathname) {
+        case '/':
             title = 'Home'
             break;
-        case '/home': 
+        case '/home':
             title = 'Home'
             break;
         case '/blog':
@@ -31,8 +31,8 @@ const Header = () => {
         case '/contact':
             title = 'Contact'
             break;
-        default:  
-            title = 'Home'
+        default:
+            title = 'Shop'
             break;
     }
 

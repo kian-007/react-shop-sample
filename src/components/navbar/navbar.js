@@ -1,12 +1,29 @@
 import React, { useEffect } from 'react';
 import './navbar.css';
 import { Link } from 'react-router-dom';
-import SubNav from './subNav'
 import CATEGORIES from './CATEGORYS.json';
 import { MdShoppingCart } from "react-icons/md";
+import { MdOutlineExpandMore } from "react-icons/md";
+import $ from 'jquery';
 
-const Navbar = ({carts}) => {
+const Navbar = ({ carts }) => {
     const categories = CATEGORIES;
+
+    useEffect(() => {
+        $('#shopbtn').on('mouseover', function () {
+            $('#shoplist').slideDown();
+        })
+
+        $('#shopbtn, #shoplist, .mySubNav').on({
+            'mouseover': () => {
+                $('#shoplist').css('display', "flex")
+                $('#shoplist').css('flex-direction', "row")
+            },
+            'mouseout': () => {
+                $('#shoplist').css('display', "none")
+            }
+        })
+    }, [])
 
     return (
         <div className="navbar">
@@ -18,7 +35,7 @@ const Navbar = ({carts}) => {
                 </li>
                 <li id="shopbtn">
                     <Link to="/shop">
-                        <button>Shop</button>
+                        <button>Shop<MdOutlineExpandMore /></button>
                     </Link>
                     <ul id="shoplist">
                         {categories.map(category => (
@@ -59,7 +76,6 @@ const Navbar = ({carts}) => {
                 </li>
             </ul>
             <br />
-            <SubNav />
         </div>
     )
 }

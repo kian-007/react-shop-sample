@@ -21,8 +21,8 @@ const Offcanvas = ({ carts }) => {
             'click': function () {
                 $('#mySidenav').toggleClass('open')
                 if ($('#mySidenav').hasClass('open')) {
-                    document.getElementById("mySidenav").style.width = "250px";
-                    document.getElementById("main").style.marginLeft = "250px";
+                    document.getElementById("mySidenav").style.width = "270px";
+                    document.getElementById("main").style.marginLeft = "270px";
                     document.getElementById("menuButton").style.transform = "rotate(90deg)";
                 } else {
                     document.getElementById("mySidenav").style.width = "0";
@@ -93,7 +93,7 @@ const Offcanvas = ({ carts }) => {
                 <button id="menuButton"  >
                     <img src="../../offcanvas.png" alt="offcanvas" />
                 </button>
-                
+
                 <div className="cart">
                     <h4>{carts.length}</h4>
                     <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />

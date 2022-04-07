@@ -29,11 +29,11 @@ const ShowSection = () => {
                 <Rimmel />
             ) : ""}
 
-            {section === "Lamp LipGloss" ? (
+            {section === "Lamp_LipGloss" ? (
                 <LampLipGloss />
             ) : ""}
 
-            {section === "Capsul LipGloss" ? (
+            {section === "Capsul_LipGloss" ? (
                 <CapsulLipGloss />
             ) : ""}
 
