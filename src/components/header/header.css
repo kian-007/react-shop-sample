@@ -59,10 +59,9 @@
         padding-right: 2px;
         padding-left: 2px;
         box-shadow: 0px 2px 5px #aaa;
-        /* background: url('/public/beautifulwo2.jpg'); */
-        background: url('/public/beautifulwo3.jpeg');
+        /* background: url('/public/beautifulwo3.jpeg');
         background-repeat: no-repeat;
-        background-size: 103% 400px;
+        background-size: 103% 400px; */
         max-height: 400px;
     }
     .header h3 {
