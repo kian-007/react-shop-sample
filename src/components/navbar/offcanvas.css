@@ -93,7 +93,7 @@
     position: absolute;
     max-height: 60px;
     z-index: 1;
-    transition: all .7s;
+    transition: all .5s;
 }
 
 .sidenav .subSideNav {
