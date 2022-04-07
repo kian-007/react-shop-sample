@@ -61,7 +61,7 @@ const Header = () => {
         if (document.body.scrollTop > 27 || document.documentElement.scrollTop > 27) {
             document.getElementById("obd").style.position = "fixed";
             document.getElementById("obd").style.backgroundColor = "#eee";
-            document.getElementById("obd").style.padding = "10px 130px";
+            document.getElementById("obd").style.padding = "12px 130px";
             document.getElementById("ooff").style.marginTop = "11px";
         } else {
             document.getElementById("obd").style.display = "absolute";
