@@ -1,4 +1,6 @@
 .header {
+    opacity: 0;
+    transition: all 1.5s;
     margin: -13px auto;
     width: 100%;
     border-top: 2px solid #aaa;
@@ -51,6 +53,7 @@
         margin: 7px;
     }
     .header {
+        opacity: 0;
         width: 100%;
         margin-top: -6%;
         padding-right: 2px;
@@ -75,12 +78,17 @@
 
 @media only screen and (min-width: 630px) {
     .header {
+        opacity: 0;
         display: flex;
         justify-content: center;
         align-items: flex-start;
-        background: url('/public/beautifulwo.png');
+        /* background: url('/public/beautifulwo.png');
         background-repeat: no-repeat;
-        background-size: 103% 780px;
+        background-size: 103% 780px; */
         min-height: 600px;
     }
+}
+
+.header.onLoad {
+    opacity: 1;
 }

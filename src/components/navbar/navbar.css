@@ -71,9 +71,9 @@
 }
 
 .navbar .subNav a:hover {
-    color: #000;
+    color: purple;
     font-weight: bolder;
-    /* box-shadow: 3px 10px 20px -5px #111; */
+    box-shadow: 3px 10px 10px -7px purple;
 }
 
 @media only screen and (max-width: 450px) {

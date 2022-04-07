@@ -1,4 +1,4 @@
-import React, { useContext } from 'react';
+import React, { useContext, useRef, useEffect } from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
@@ -13,28 +13,9 @@ const Header = () => {
     let { pathname } = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
     const { carts } = useContext(CartContext)
     console.log("carts", carts)
+    const headerref = useRef(null);
 
-    let title = "";
-    switch (pathname) {
-        case '/':
-            title = 'KikiCutest \\ Home'
-            break;
-        case '/home':
-            title = 'KikiCutest \\ Home'
-            break;
-        case '/blog':
-            title = 'Blog'
-            break;
-        case '/about':
-            title = 'About'
-            break;
-        case '/contact':
-            title = 'Contact'
-            break;
-        default:
-            title = 'Shop'
-            break;
-    }
+
 
     //big screen
     window.onscroll = function () { scrollFunction(); scrollFunctionn(); };
@@ -53,7 +34,7 @@ const Header = () => {
             document.getElementById("nav").style.padding = "0px 0px";
             document.getElementById("nav").style.margin = "30px";
             document.getElementById("nav").style.width = "auto";
-            document.getElementById("navbarcontent").style.justifyContent = "flex-start"; 
+            document.getElementById("navbarcontent").style.justifyContent = "flex-start";
         }
     }
 
@@ -72,12 +53,86 @@ const Header = () => {
         }
     }
 
-    
-  
+    useRef()
 
+
+
+    let title = "";
+    let background = {}
+    switch (pathname) {
+        case '':
+            title = 'KikiCutest \\ Home'
+            background = {
+                backgroundImage: "url(/beautifulwo.png)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#bcb3ad",
+            }
+            break;
+        case '/':
+            title = 'KikiCutest \\ Home'
+            background = {
+                backgroundImage: "url(/beautifulwo.png)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#bcb3ad",
+            }
+            break;
+        case '/home':
+            title = 'KikiCutest \\ Home'
+            background = {
+                backgroundImage: "url(/beautifulwo.png)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#bcb3ad",
+            }
+            break;
+        case '/blog':
+            title = 'Blog'
+            background = {
+                backgroundImage: "url(/beautifulwo3.jpeg)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#2b2a26"
+            }
+            break;
+        case '/about':
+            title = 'About'
+            background = {
+                backgroundImage: "url(/beautifulwo3.jpeg)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#2b2a26"
+            }
+            break;
+        case '/contact':
+            title = 'Contact'
+            background = {
+                backgroundImage: "url(/beautifulwo3.jpeg)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#2b2a26"
+            }
+            break;
+        default:
+            title = 'Shop'
+            background = {
+                backgroundImage: "url(/beautifulwo3.jpeg)",
+                backgroundRepeat: "no-repeat",
+                backgroundSize: "90% 630px",
+                backgroundColor: "#2b2a26"
+            }
+            break;
+    }
+
+    useEffect(() => {
+        headerref.current.classList.add('onLoad');
+    }, [])
+
+    console.log("ref", headerref)
 
     return (
-        <div className="header">
+        <div className="header" style={background} ref={headerref}>
             <Navbar carts={carts} />
             <Offcanvas carts={carts} />
             <h3>{title} '^_^'</h3>
