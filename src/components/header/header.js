@@ -61,8 +61,8 @@ const Header = () => {
         if (document.body.scrollTop > 27 || document.documentElement.scrollTop > 27) {
             document.getElementById("obd").style.position = "fixed";
             document.getElementById("obd").style.backgroundColor = "#eee";
-            document.getElementById("obd").style.padding = "12px 130px";
-            document.getElementById("ooff").style.marginTop = "11px";
+            document.getElementById("obd").style.padding = "15px 130px";
+            document.getElementById("ooff").style.marginTop = "0px";
         } else {
             document.getElementById("obd").style.display = "absolute";
             document.getElementById("obd").style.backgroundColor = "rgba(255, 157, 157, 0.5)";
