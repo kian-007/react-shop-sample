@@ -28,6 +28,7 @@ const Header = () => {
             document.getElementById("nav").style.margin = "-30px";
             document.getElementById("navbarcontent").style.justifyContent = "flex-end";
             document.getElementById("nav").style.zIndex = "1";
+            document.getElementById("nav").style.boxShadow = "5px 5px 20px -7px #999";
         }
         else {
             document.getElementById("nav").style.position = "relative";
