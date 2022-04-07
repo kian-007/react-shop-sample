@@ -1,6 +1,10 @@
 .navbar {
-    background-color: #eee;
+    background-color: #ffcccc;
     margin: 30px 30%;
+}
+
+#nav {
+    transition: all .7s;
 }
 
 #navbarcontent {
@@ -12,6 +16,10 @@
     display: inline;
     width: 70%;
     padding-inline-start: 20px;
+}
+
+.navbar>ul {
+    align-items: center;
 }
 
 .navbar ul li {
@@ -58,12 +66,14 @@
 
 .navbar .subNav a {
     text-decoration: none;
-    color: #111;
+    color: #555;
     transition: color .3s;
 }
 
 .navbar .subNav a:hover {
-    color: #fff;
+    color: #000;
+    font-weight: bolder;
+    /* box-shadow: 3px 10px 20px -5px #111; */
 }
 
 @media only screen and (max-width: 450px) {
@@ -78,7 +88,7 @@
 
 #shoplist {
     display: none;
-    background-color: #777;
+    background-color: #fff;
     position: absolute;
     width: auto;
     /* overflow: hidden; */

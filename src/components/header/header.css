@@ -1,12 +1,13 @@
 .header {
-    margin: -7px auto;
-    width: 90%;
+    margin: -13px auto;
+    width: 100%;
     border-top: 2px solid #aaa;
     border-bottom: 1px solid #ccc;
     background-color: #fff;
     padding-bottom: 15px;
     /* overflow: hidden; */
-    min-height: 370px;
+    min-height: 400px;
+    /* background: url('/public/girls.jpg'); */
 }
 
 .header h3 {
@@ -41,6 +42,11 @@
         margin-top: -6%;
         padding-right: 2px;
         box-shadow: 0px 2px 5px #aaa;
+        /* background: url('/public/beautifulwo2.jpg'); */
+        background: url('/public/beautifulwo3.jpeg');
+        background-repeat: no-repeat;
+        background-size: 107% 400px;
+        max-height: 400px;
     }
     .header h3 {
         top: 80px;
@@ -56,6 +62,10 @@
     .header {
         display: flex;
         justify-content: center;
-        align-items: start;
+        align-items: flex-start;
+        background: url('/public/beautifulwo.png');
+        background-repeat: no-repeat;
+        background-size: 107% 780px;
+        min-height: 600px;
     }
 }

@@ -17,10 +17,10 @@ const Header = () => {
     let title = "";
     switch (pathname) {
         case '/':
-            title = 'Home'
+            title = 'KikiCutest \\ Home'
             break;
         case '/home':
-            title = 'Home'
+            title = 'KikiCutest \\ Home'
             break;
         case '/blog':
             title = 'Blog'
@@ -34,6 +34,27 @@ const Header = () => {
         default:
             title = 'Shop'
             break;
+    }
+
+    window.onscroll = function () { scrollFunction() };
+
+    function scrollFunction() {
+        if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) {
+            document.getElementById("nav").style.position = "fixed";
+            document.getElementById("nav").style.padding = "0px 600px";
+            document.getElementById("nav").style.paddingTop = "15px";
+            document.getElementById("nav").style.margin = "-9px";
+            // document.getElementById("nav").style.width = "100%";
+            document.getElementById("navbarcontent").style.justifyContent = "flex-end";
+            document.getElementById("nav").style.zIndex = "1";
+        } 
+        else{
+            document.getElementById("nav").style.position = "relative";
+            document.getElementById("nav").style.padding = "0px 0px";
+            document.getElementById("nav").style.margin = "30px";
+            document.getElementById("nav").style.width = "auto";
+            document.getElementById("navbarcontent").style.justifyContent = "flex-start";
+        }
     }
 
     return (

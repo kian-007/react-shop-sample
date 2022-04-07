@@ -11,7 +11,7 @@ const Navbar = ({ carts }) => {
 
     useEffect(() => {
         $('#shopbtn').on('mouseover', function () {
-            $('#shoplist').slideDown();
+            $('#shoplist').slideDown(270);
         })
 
         $('#shopbtn, #shoplist, .mySubNav').on({
@@ -26,7 +26,7 @@ const Navbar = ({ carts }) => {
     }, [])
 
     return (
-        <div className="navbar">
+        <div className="navbar" id="nav">
             <ul id="navbarcontent">
                 <li>
                     <Link to="/home">
@@ -35,7 +35,9 @@ const Navbar = ({ carts }) => {
                 </li>
                 <li id="shopbtn">
                     <Link to="/shop">
-                        <button>Shop<MdOutlineExpandMore /></button>
+                        <button>Shop
+                            {/* {<MdOutlineExpandMore/>} */}
+                        </button>
                     </Link>
                     <ul id="shoplist">
                         {categories.map(category => (
