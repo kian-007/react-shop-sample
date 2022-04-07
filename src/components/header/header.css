@@ -37,6 +37,18 @@
     .offcanvas {
         display: inline-block;
     }
+    .offcanvas {
+        display: flex;
+        justify-content: center;
+        margin-top: 45px;
+    }
+    .offcanvasButtonDiv {
+        float: right;
+    }
+    .header #menuButton {
+        float: right;
+        margin: 7px;
+    }
     .header {
         width: 101%;
         margin-top: -6%;
@@ -45,16 +57,17 @@
         /* background: url('/public/beautifulwo2.jpg'); */
         background: url('/public/beautifulwo3.jpeg');
         background-repeat: no-repeat;
-        background-size: 107% 400px;
+        background-size: 103% 400px;
         max-height: 400px;
     }
     .header h3 {
         top: 80px;
         right: 20px;
+        color: #ddd;
     }
     .header .cart {
         position: relative;
-        margin: 30px 0;
+        margin: 15px 0;
     }
 }
 
@@ -65,7 +78,7 @@
         align-items: flex-start;
         background: url('/public/beautifulwo.png');
         background-repeat: no-repeat;
-        background-size: 107% 780px;
+        background-size: 103% 780px;
         min-height: 600px;
     }
 }

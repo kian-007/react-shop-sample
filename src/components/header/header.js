@@ -36,26 +36,44 @@ const Header = () => {
             break;
     }
 
-    window.onscroll = function () { scrollFunction() };
-
+    window.onscroll = function () { scrollFunction(); scrollFunctionn(); };
     function scrollFunction() {
         if (document.body.scrollTop > 70 || document.documentElement.scrollTop > 70) {
             document.getElementById("nav").style.position = "fixed";
             document.getElementById("nav").style.padding = "0px 600px";
             document.getElementById("nav").style.paddingTop = "15px";
             document.getElementById("nav").style.margin = "-9px";
-            // document.getElementById("nav").style.width = "100%";
             document.getElementById("navbarcontent").style.justifyContent = "flex-end";
             document.getElementById("nav").style.zIndex = "1";
-        } 
-        else{
+            
+        }
+        else {
             document.getElementById("nav").style.position = "relative";
             document.getElementById("nav").style.padding = "0px 0px";
             document.getElementById("nav").style.margin = "30px";
             document.getElementById("nav").style.width = "auto";
             document.getElementById("navbarcontent").style.justifyContent = "flex-start";
+            
         }
     }
+
+    function scrollFunctionn() {
+        if (document.body.scrollTop > 27 || document.documentElement.scrollTop > 27) {
+            document.getElementById("obd").style.position = "fixed";
+            document.getElementById("obd").style.backgroundColor = "#eee";
+            document.getElementById("obd").style.padding = "10px 130px";
+            document.getElementById("ooff").style.marginTop = "15px";
+        } else {
+            document.getElementById("obd").style.position = "relative";
+            document.getElementById("obd").style.backgroundColor = "rgba(237, 237, 237, 0.5)";
+            document.getElementById("obd").style.padding = "0px 0px";
+            document.getElementById("ooff").style.marginTop = "45px";
+        }
+    }
+
+    
+  
+
 
     return (
         <div className="header">

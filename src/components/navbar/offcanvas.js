@@ -54,14 +54,15 @@ const Offcanvas = ({ carts }) => {
             $(this).find('.subCategory').removeClass('current')
         })
 
-
-
     }, [])
+
+    
+
 
 
 
     return (
-        <div className="offcanvas">
+        <div className="offcanvas" id="ooff">
             <div id="mySidenav" className="sidenav">
                 <ul>
                     <li>
@@ -88,7 +89,7 @@ const Offcanvas = ({ carts }) => {
 
             </div>
 
-            <div className="offcanvasButtonDiv">
+            <div className="offcanvasButtonDiv" id="obd">
                 {/* <!-- Use any element to open the sidenav --> */}
                 <button id="menuButton"  >
                     <img src="../../offcanvas.png" alt="offcanvas" />
