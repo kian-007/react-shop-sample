@@ -105,3 +105,16 @@
     display: inline;
     margin-right: 1px;
 }
+
+#cartselct {
+    color: black;
+}
+
+#cartselct:hover {
+    color: white;
+}
+
+#cartselct:active {
+    color: rgb(255, 66, 66);
+    ;
+}

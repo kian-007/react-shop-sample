@@ -1,10 +1,35 @@
-import React, { useEffect, useRef } from 'react';
-import { Image } from '../../../components';
+import React, { useEffect, useRef, useContext } from 'react';
+import { Link } from 'react-router-dom';
+import { ButtonComponent, Image } from '../../../components';
 import { PROJECT_URL } from '../../../config/general';
+import { CartContext } from '../../../contexts/cartContext';
+import { ThemeContext } from '../../../contexts/themeContext';
 
 
-const HandCreamItems = ({item}) => {
+const HandCreamItems = ({ item }) => {
     const handCreamItemsRef = useRef(null)
+
+
+    const addCart_imgSrc = "../../add_circle3.png";
+    const removeCart_imgSrc = "../../cart_remove.png";
+    const themeValues = useContext(ThemeContext)
+    const { carts, dispatchCart } = useContext(CartContext)
+
+    const added = carts.includes(item.id)
+
+    const handleAdd = () => {
+        if (added) {
+            dispatchCart({
+                type: 'REMOVE_FROM_CART',
+                id: item.id,
+            })
+        } else {
+            dispatchCart({
+                type: "ADD_TO_CART",
+                id: item.id,
+            })
+        }
+    }
 
     useEffect(() => {
         handCreamItemsRef.current.classList.add('visible')
@@ -13,6 +38,20 @@ const HandCreamItems = ({item}) => {
     return (
         <li key={item.id} className="handCreamItems" ref={handCreamItemsRef}>
             <Image myid="handCreamImage" imageSrc={`${PROJECT_URL}/images/skin/${item.image}`} />
+            <ButtonComponent handleClick={handleAdd} style={{ color: themeValues.theme.color }}
+                cl={added ? "added" : ""}>
+                {added ? (
+                    <>
+                        <Image myid="myImg" imageSrc={removeCart_imgSrc} />
+                        Remove from Cart
+                    </>
+                ) : (
+                    <>
+                        <Image myid="myImg" imageSrc={addCart_imgSrc} />
+                        Add to Cart
+                    </>
+                )}
+            </ButtonComponent>
         </li>
     );
 }

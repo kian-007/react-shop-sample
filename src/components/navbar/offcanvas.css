@@ -118,3 +118,12 @@
     background-color: #aaa;
     color: #fff;
 }
+
+#cartselct:hover {
+    color: white;
+}
+
+#cartselct:active {
+    color: rgb(255, 66, 66);
+    ;
+}

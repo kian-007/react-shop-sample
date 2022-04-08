@@ -56,7 +56,7 @@ const Offcanvas = ({ carts }) => {
 
     }, [])
 
-    
+
 
 
 
@@ -97,7 +97,9 @@ const Offcanvas = ({ carts }) => {
 
                 <div className="cart">
                     <h4>{carts.length}</h4>
-                    <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />
+                    <Link to="/cartselection" id="cartselct">
+                        <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />
+                    </Link>
                     {/* <img src="../../cart_icon.png" alt="cart_icon"/> */}
                 </div>
             </div>
@@ -105,7 +107,7 @@ const Offcanvas = ({ carts }) => {
             {/* <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page --> */}
             <div id="main">
             </div>
-        </div>
+        </div >
     )
 }
 

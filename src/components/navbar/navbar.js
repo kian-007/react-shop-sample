@@ -72,7 +72,9 @@ const Navbar = ({ carts }) => {
                 <li>
                     <div className="cart">
                         <h4>{carts.length}</h4>
-                        <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />
+                        <Link to="/cartselection" id="cartselct">
+                            <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />
+                        </Link>
                         {/* <img src="../../cart_icon.png" alt="cart_icon"/> */}
                     </div>
                 </li>

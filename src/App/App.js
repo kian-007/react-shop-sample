@@ -1,14 +1,15 @@
 import React, { useEffect } from 'react';
 import './App.css';
-import { Home, About, Contact, Blog, SingleProduct, Layout, Mirror, Beauty1, ShowSection } from '../components';
 import ThemeContextProvider from '../contexts/themeContext';
+import CATEGORY from '../components/navbar/CATEGORYS.json'
+import $ from 'jquery';
+import CartSelection from '../components/cartSelection/cartSelection';
+import { Home, About, Contact, Blog, SingleProduct, Layout, ShowSection } from '../components';
 import {
   BrowserRouter as Router,
   Routes,
   Route,
 } from 'react-router-dom';
-import CATEGORY from '../components/navbar/CATEGORYS.json'
-import $ from 'jquery';
 
 
 
@@ -44,6 +45,7 @@ function App() {
               <Route path="/blog" element={<Blog />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/cartselection" element={<CartSelection />} />
             </Routes>
           </Layout>
         </Router>
