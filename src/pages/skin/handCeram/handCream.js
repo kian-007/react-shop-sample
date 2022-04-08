@@ -10,7 +10,7 @@ const HandCream = () => {
         <div className="container">
             <ul className="handCreams">
                 {items.map(category => (
-                    category.Skin.handcream.items.map(item => (
+                    category.skin.handcream.items.map(item => (
                         <HandCreamItems item={item} />
                     ))
                 ))}

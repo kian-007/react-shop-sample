@@ -11,7 +11,7 @@ const Rimmel = () => {
         <div className="container">
             <ul className="rimmels">
                 {items.map(category => (
-                    category.Beauty.rimmel.items.map(item => (
+                    category.beauty.rimmel.items.map(item => (
                         <RimmelItems item={item} />
                     ))
                 ))}

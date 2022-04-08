@@ -10,7 +10,7 @@ const CapsulLipGloss = () => {
         <div className="container">
             <ul className="capsulLipGlosses">
                 {items.map(category => (
-                    category.Beauty.capsullipgloss.items.map(item => (
+                    category.beauty.capsullipgloss.items.map(item => (
                         <CapsulLipGlossItems item={item} />
                     ))
                 ))}

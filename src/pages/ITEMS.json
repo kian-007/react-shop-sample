@@ -58,7 +58,7 @@
             ]
         }
     },
-    "Skin": {
+    "skin": {
         "handcream": {
             "name": "handcream",
             "price": 20,
@@ -125,7 +125,7 @@
             ]
         }
     },
-    "Beauty": {
+    "beauty": {
         "bag": {
             "name": "bag",
             "price": 40,
