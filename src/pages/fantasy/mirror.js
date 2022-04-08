@@ -11,7 +11,7 @@ const Mirror = () => {
         <div className="container">
             <ul className="mirrors">
                 {items.map(category => (
-                    category.Fantasy.mirror.items.map(item => (
+                    category.fantasy.mirror.items.map(item => (
                         <MirrorItems item={item} />
                     ))
                 ))}
