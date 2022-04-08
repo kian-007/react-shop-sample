@@ -9,7 +9,7 @@
 
 .cartselection li {
     margin: 10px;
-    width: 270px;
+    width: 180px;
     display: flex;
     flex-direction: column;
     padding: 10px;
