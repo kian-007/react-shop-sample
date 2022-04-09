@@ -12,6 +12,7 @@ const Header = () => {
     // console.log("location", location);
     let { pathname } = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
     const { carts } = useContext(CartContext)
+    let { added } = useContext(CartContext)
     console.log("carts", carts)
     const headerref = useRef(null);
 
@@ -54,7 +55,7 @@ const Header = () => {
         }
     }
 
-    useRef()
+
 
 
 
@@ -130,7 +131,22 @@ const Header = () => {
         headerref.current.classList.add('onLoad');
     }, [])
 
-    console.log("ref", headerref)
+    
+
+    const neww = []
+    useEffect(() => {
+        if (carts.length > 0) {
+            neww.push.apply(neww, carts)
+            localStorage.setItem('carts', JSON.stringify(neww))
+            // setRefresh(refresh + 1)
+        } else {
+            let storedData = localStorage.getItem('carts')
+            storedData = JSON.parse(storedData)
+            carts.push.apply(carts, storedData)
+            // setNeww(storedData)
+        }
+    }, [carts, added])
+    console.log("neww", neww)
 
     return (
         <div className="header" style={background} ref={headerref}>

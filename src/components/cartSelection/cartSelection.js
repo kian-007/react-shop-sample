@@ -1,4 +1,4 @@
-import React, { useParams, useContext, useEffect } from 'react';
+import React, { useParams, useContext, useEffect, useState } from 'react';
 import { CartContext } from '../../contexts/cartContext';
 import PRODUCTS from '../../pages/ITEMS.json'
 import './cartSelection.css';
@@ -10,6 +10,8 @@ const CartSelection = () => {
     // const selections = useParams()
     // console.log("selections", selections)
     const { carts } = useContext(CartContext)
+    const [newCarts, setNewCarts] = useState([])
+
 
     let selection = []
     carts.map((cartitem) => {
@@ -22,13 +24,15 @@ const CartSelection = () => {
                             value4['price'] = value3['price']
                             value4['category'] = category
                             selection.push(value4)
-                            console.log("selection: ", selection)
+                            // console.log("selection: ", selection)
                         }
                     }
                 }
             }
         }
     })
+
+   
 
     return (
         <ul className="cartselection">

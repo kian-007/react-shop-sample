@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import './navbar.css';
 import { Link } from 'react-router-dom';
 import CATEGORIES from './CATEGORYS.json';
@@ -8,6 +8,7 @@ import $ from 'jquery';
 
 const Navbar = ({ carts }) => {
     const categories = CATEGORIES;
+    const [load, setLoad] = useState()
 
     useEffect(() => {
         $('#shopbtn').on('mouseover', function () {
@@ -36,6 +37,13 @@ const Navbar = ({ carts }) => {
         })
 
     }, [])
+
+    let data = 0;
+    data = carts.length;
+    
+    useEffect(() => {
+        setLoad(data)
+    },[data, carts])
 
     return (
         <div className="navbar" id="nav">
@@ -83,7 +91,7 @@ const Navbar = ({ carts }) => {
                 </li>
                 <li>
                     <div className="cart">
-                        <h4>{carts.length}</h4>
+                        <h4>{load}</h4>
                         <Link to="/cartselection" id="cartselct">
                             <MdShoppingCart className="MdShoppingCart" size="25px" style={{ margin: '-3px 0' }} />
                         </Link>

@@ -9,8 +9,10 @@ const CartContextProvider = (props) =>{
         carts: []
     })
 
+    let added = false;
+
     return(
-        <CartContext.Provider value={{...props, carts: state.carts, dispatchCart: dispatch}} >
+        <CartContext.Provider value={{...props, carts: state.carts, dispatchCart: dispatch, added}} >
             {props.children}
         </CartContext.Provider>
     )

@@ -1,4 +1,4 @@
-import React, { useContext, useEffect, useRef } from 'react';
+import React, { useContext, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { PROJECT_URL } from '../../config/general';
 import { CartContext } from '../../contexts/cartContext';
@@ -12,9 +12,13 @@ const ProductItems = ({ item }) => {
     const addCart_imgSrc = "../../add_circle3.png";
     const removeCart_imgSrc = "../../cart_remove.png";
     const themeValues = useContext(ThemeContext)
-    const { carts, dispatchCart } = useContext(CartContext)
+    const { carts, dispatchCart} = useContext(CartContext)
+    let { added} = useContext(CartContext)
+    const [refresh, setRefresh] = useState(0)
+    // const [data, setData] = useState([])
+    // const [neww, setNeww] = useState([])
 
-    const added = carts.includes(item.id)
+    added = carts.includes(item.id)
 
     const handleAdd = () => {
         if (added) {
@@ -33,6 +37,21 @@ const ProductItems = ({ item }) => {
     useEffect(() => {
         productItemsRef.current.classList.add('visible')
     }, [])
+
+    const neww = []
+    useEffect(() => {
+        if (carts.length > 0) {
+            neww.push.apply(neww, carts)
+            localStorage.setItem('carts', JSON.stringify(neww))
+            // setRefresh(refresh + 1)
+        } else {
+            let storedData = localStorage.getItem('carts')
+            storedData = JSON.parse(storedData)
+            carts.push.apply(carts, storedData)
+            // setNeww(storedData)
+        }
+    }, [carts, added])
+
 
     return (
         <li key={item.id} className="productItems" ref={productItemsRef}>
