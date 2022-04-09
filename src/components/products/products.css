@@ -19,11 +19,11 @@
     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
 }
 
-a {
+.products a {
     width: 270px;
 }
 
-a img {
+.products a img {
     width: 100%;
 }
 
