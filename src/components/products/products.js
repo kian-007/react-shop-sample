@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import PRODUCTS from '../../App/PRODUCTS.json'
-import {ProductItems, MySpinner, ReactSlick} from '../';
+import { ProductItems, MySpinner, ReactSlick } from '../';
 import './products.css';
 
 
@@ -30,9 +30,23 @@ const Products = () => {
 
     useEffect(() => {
         setInterval(() => {
-            setData(PRODUCTS);
+            setData(uselesslist);
         }, 500);
     }, [])
+
+    const uselesslist = []
+    for (const [key, value] of Object.entries(PRODUCTS)) {
+        for (const [category, value2] of Object.entries(value)) {
+            for (const [sectiondata, value3] of Object.entries(value2)) {
+                for (const [sectionitem, value4] of Object.entries(value3['items'])) {
+                    value4['name'] = value3['name']
+                    value4['price'] = value3['price']
+                    value4['category'] = category
+                    uselesslist.push(value4)
+                }
+            }
+        }
+    }
 
     return (
         <div>

@@ -23,6 +23,18 @@ const Navbar = ({ carts }) => {
                 $('#shoplist').css('display', "none")
             }
         })
+
+        $('.subNav, .mySubNav').find('li').on({
+            'mouseover': function () {
+                $(this).parent('ul').find('button').css('backgroundColor', "#48dbfb")
+                $(this).parent('ul').find('button').css('color', "#fff")
+            },
+            'mouseout': function () {
+                $(this).parent('ul').find('button').css('backgroundColor', "#eee")
+                $(this).parent('ul').find('button').css('color', "#000")
+            }
+        })
+
     }, [])
 
     return (

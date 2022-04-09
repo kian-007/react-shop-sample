@@ -61,7 +61,12 @@
 }
 
 .navbar .subNav li {
-    padding: 10px 5px;
+    padding: 7px 5px;
+}
+
+.navbar .subNav button {
+    font-weight: bold;
+    transition: color .3s;
 }
 
 .navbar .subNav a {

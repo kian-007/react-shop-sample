@@ -41,6 +41,7 @@ const MirrorItems = ({ item }) => {
     return (
         <li key={item.id} className="mirrorItems" ref={mirrorItemsRef}>
             <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
+            <span>{item.price}</span>
             <ButtonComponent handleClick={handleAdd} style={{color: themeValues.theme.color}} 
             cl={added? "added" : ""}>
                 {added ? (

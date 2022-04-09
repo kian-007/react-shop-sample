@@ -19,6 +19,14 @@
     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
 }
 
+a {
+    width: 270px;
+}
+
+a img {
+    width: 100%;
+}
+
 .products li:hover {
     color: #0077ff;
     box-shadow: rgb(38, 57, 77) 0px 22px 22px 0px;

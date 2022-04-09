@@ -16,7 +16,15 @@
     transition: box-shadow 0.3s, opacity 1.5s 0s;
     border-radius: 7px;
     border: 1px solid #eee;
-    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+    box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 50px;
+}
+
+a {
+    width: 180px;
+}
+
+a img {
+    width: 100%;
 }
 
 

@@ -34,13 +34,13 @@ const ReactSlick = ({ item }) => {
                 )} */}
 
                 <div>
-                    <img src={`${PROJECT_URL}/images2/copy.jpg`} />
+                    <img src={`${PROJECT_URL}/images/fantasy/mir15.jpg`} />
                 </div>
                 <div>
-                    <img src={`${PROJECT_URL}/images2/copy.jpg`} />
+                    <img src={`${PROJECT_URL}/images/beauty/balmbastani1.jpg`} />
                 </div>
                 <div>
-                    <img src={`${PROJECT_URL}/images2/copy.jpg`} />
+                    <img src={`${PROJECT_URL}/images/beauty/brushes.jpg`} />
                 </div>
 
 

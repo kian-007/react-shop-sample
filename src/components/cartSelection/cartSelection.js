@@ -33,11 +33,11 @@ const CartSelection = () => {
     return (
         <ul className="cartselection">
             {selection.map((item) => (
-                <li>
+                <li key={item.id}>
+                    <h4>{item.name}</h4>
                     <Link to={`/product/${item.id}`}>
-                        <h4>{item.name}</h4>
+                        <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/${item.category}/${item.image}`} />
                     </Link>
-                    <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/${item.category}/${item.image}`} />
                     <span>{item['price']}</span>
                 </li>
             ))}
