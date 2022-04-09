@@ -36,6 +36,12 @@
     .products li {
         width: 70%;
     }
+    .products a {
+        width: 100%;
+    }
+    .products a img {
+        width: 100%;
+    }
 }
 
 .placeholder {

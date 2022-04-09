@@ -37,6 +37,12 @@ a img {
     .cartselection li {
         width: 30%;
     }
+    a {
+        width: 100%;
+    }
+    a img {
+        width: 100%;
+    }
 }
 
 .placeholder {
