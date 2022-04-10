@@ -68,7 +68,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo.png)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#bcb3ad",
 
             }
@@ -78,7 +78,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo.png)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#bcb3ad",
 
             }
@@ -88,7 +88,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo.png)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#bcb3ad",
 
             }
@@ -98,7 +98,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo3.jpeg)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#2b2a26"
             }
             break;
@@ -107,7 +107,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo3.jpeg)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#2b2a26"
             }
             break;
@@ -116,7 +116,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo3.jpeg)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#2b2a26"
             }
             break;
@@ -125,7 +125,7 @@ const Header = () => {
             background = {
                 backgroundImage: "url(/beautifulwo3.jpeg)",
                 backgroundRepeat: "no-repeat",
-                backgroundSize: "90% 630px",
+                backgroundSize: "cover",
                 backgroundColor: "#2b2a26",
             }
             break;
@@ -138,7 +138,7 @@ const Header = () => {
                 background = {
                     backgroundImage: "url(/beautifulwo3.jpeg)",
                     backgroundRepeat: "no-repeat",
-                    backgroundSize: "90% 630px",
+                    backgroundSize: "cover",
                     backgroundColor: "#2b2a26",
                 }
             }

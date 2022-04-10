@@ -62,7 +62,7 @@
         box-shadow: 0px 2px 5px #aaa;
         /* background: url('/public/beautifulwo3.jpeg');
         background-repeat: no-repeat;
-        background-size: 103% 400px; */
+        */
         max-height: 400px;
     }
     .header h3 {
@@ -86,6 +86,19 @@
         background-repeat: no-repeat;
         background-size: 103% 780px; */
         min-height: 600px;
+    }
+}
+
+@media only screen and (min-width: 1200px) {
+    .header {
+        opacity: 0;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        /* background: url('/public/beautifulwo.png');
+        background-repeat: no-repeat;
+        background-size: 103% 780px; */
+        min-height: 750px;
     }
 }
 
