@@ -96,7 +96,7 @@ const Header = () => {
         case '/blog':
             title = 'Blog'
             background = {
-                backgroundImage: "url(/beautifulwo3.jpeg)",
+                backgroundImage: "url(/super.jpg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundColor: "#2b2a26"
@@ -123,7 +123,7 @@ const Header = () => {
         default:
             title = 'Shop'
             background = {
-                backgroundImage: "url(/beautifulwo3.jpeg)",
+                backgroundImage: "url(/super.jpg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundColor: "#2b2a26",
@@ -136,7 +136,7 @@ const Header = () => {
             if (pathname == `/shop/${category.title}/${section}`) {
                 title = `Shop / ${section}`;
                 background = {
-                    backgroundImage: "url(/beautifulwo3.jpeg)",
+                    backgroundImage: "url(/super.jpg)",
                     backgroundRepeat: "no-repeat",
                     backgroundSize: "cover",
                     backgroundColor: "#2b2a26",
