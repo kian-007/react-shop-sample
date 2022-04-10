@@ -37,7 +37,8 @@ const Blog = () => {
     const handleClickOnPages = useCallback((activePageNumber) => {
         setActivePageNumber(activePageNumber);
     }, [])
-
+    
+    console.log('active', activePageNumber)
     console.log('pagesCount', pagesCount)
 
     return (

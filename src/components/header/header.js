@@ -1,4 +1,4 @@
-import React, { useContext, useRef, useEffect } from 'react';
+import React, { useContext, useRef, useEffect, useState } from 'react';
 import Navbar from '../navbar/navbar';
 import './header.css';
 import { useLocation } from 'react-router-dom';
@@ -16,7 +16,7 @@ const Header = () => {
     let { added } = useContext(CartContext)
     console.log("carts", carts)
     const headerref = useRef(null);
-
+    const [refresh, setRefresh] = useState(0)
 
 
     //big screen
@@ -158,14 +158,14 @@ const Header = () => {
         if (carts.length > 0) {
             neww.push.apply(neww, carts)
             localStorage.setItem('carts', JSON.stringify(neww))
-            // setRefresh(refresh + 1)
+            setRefresh(refresh + 1)
         } else {
             let storedData = localStorage.getItem('carts')
             storedData = JSON.parse(storedData)
             carts.push.apply(carts, storedData)
-            // setNeww(storedData)
+            setRefresh(refresh + 1)
         }
-    }, [carts, added])
+    }, [carts, added, refresh])
     console.log("neww", neww)
 
     return (

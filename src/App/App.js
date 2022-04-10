@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import './App.css';
 import ThemeContextProvider from '../contexts/themeContext';
 import CATEGORY from '../components/navbar/CATEGORYS.json'
+import PRODUCTS from '../pages/ITEMS.json';
 import $ from 'jquery';
 import CartSelection from '../components/cartSelection/cartSelection';
 import { Home, About, Contact, Blog, Alaki, SingleProduct, Layout, ShowSection } from '../components';
@@ -25,7 +26,6 @@ function App() {
       // $(this).css('background-color', "black")
     })
   }, [])
-
 
 
   
