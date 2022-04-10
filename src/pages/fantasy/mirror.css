@@ -23,11 +23,11 @@
     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
 }
 
-a {
+.mirrors li a {
     width: 270px;
 }
 
-a img {
+.mirrors li a img {
     width: 100%;
     filter: saturate(150%);
     -webkit-filter: saturate(150%);
@@ -45,10 +45,10 @@ a img {
     .placeholder {
         display: none;
     }
-    a {
+    .mirrors li a {
         width: 100%;
     }
-    a img {
+    .mirrors li a img {
         width: 100%;
     }
 }

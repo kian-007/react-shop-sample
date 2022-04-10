@@ -1,6 +1,6 @@
 /* The side navigation menu */
 
-.sidenav {
+.offcanvas .sidenav {
     height: 100%;
     /* 100% Full-height */
     width: 0;

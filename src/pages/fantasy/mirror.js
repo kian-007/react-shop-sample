@@ -1,11 +1,12 @@
 import React from 'react';
 import ITEMS from '../ITEMS.json';
 import './mirror.css';
-import {  MirrorItems } from '../../components';
+import { MirrorItems } from '../../components';
 
 const Mirror = () => {
     const items = ITEMS
-    
+
+
 
     return (
         <div className="container">
