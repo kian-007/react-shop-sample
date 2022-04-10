@@ -4,7 +4,7 @@ import ThemeContextProvider from '../contexts/themeContext';
 import CATEGORY from '../components/navbar/CATEGORYS.json'
 import $ from 'jquery';
 import CartSelection from '../components/cartSelection/cartSelection';
-import { Home, About, Contact, Blog, SingleProduct, Layout, ShowSection } from '../components';
+import { Home, About, Contact, Blog, Alaki, SingleProduct, Layout, ShowSection } from '../components';
 import {
   BrowserRouter as Router,
   Routes,
@@ -37,17 +37,19 @@ function App() {
           <Layout>
             <Routes>
               <Route path="/" element={<Home />} />
+              <Route path="/home" element={<Home />} />
               <Route path="*" element={<Home />} />
               <Route path="/product/:id" element={<SingleProduct />} />
-              {categories.map((category) => (
+              {categories.map((category, index) => (
                 category.section.map((sec) => (
-                  <Route path={`shop/${category.title}/:section`} element={<ShowSection />} />
+                  <Route key={index} path={`shop/${category.title}/:section`} element={<ShowSection />} />
                 ))
               ))}
               <Route path="/blog" element={<Blog />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/cartselection" element={<CartSelection />} />
+              <Route key="alaki" path="/alaki" element={<Alaki/>} />
             </Routes>
           </Layout>
         </Router>

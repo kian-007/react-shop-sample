@@ -60,12 +60,12 @@ const Navbar = ({ carts }) => {
                         </button>
                     </Link>
                     <ul id="shoplist">
-                        {categories.map(category => (
-                            <li>
+                        {categories.map((category, index) => (
+                            <li key={index}>
                                 <ul className="subNav mySubNav" id={category.title}>
                                     <button id={`${category.title}Btn`}>{category.title}</button>
-                                    {category.section.map((sec) => (
-                                        <li><Link to={`shop/${category.title}/${sec}`} >{sec}</Link></li>
+                                    {category.section.map((sec, index2) => (
+                                        <li key={index2}><Link to={`shop/${category.title}/${sec}`} >{sec}</Link></li>
                                     ))}
                                 </ul>
                             </li>

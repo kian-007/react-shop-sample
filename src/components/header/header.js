@@ -4,6 +4,7 @@ import './header.css';
 import { useLocation } from 'react-router-dom';
 import { CartContext } from '../../contexts/cartContext';
 import Offcanvas from '../navbar/offcanvas';
+import CATEGORY from '../navbar/CATEGORYS.json';
 
 
 
@@ -69,7 +70,7 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#bcb3ad",
-                
+
             }
             break;
         case '/':
@@ -79,7 +80,7 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#bcb3ad",
-                
+
             }
             break;
         case '/home':
@@ -89,7 +90,7 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#bcb3ad",
-                
+
             }
             break;
         case '/blog':
@@ -126,11 +127,25 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#2b2a26",
-                filter: "saturate(150%)",
-                webkitFilter: "saturate(150%)",
             }
             break;
     }
+
+    CATEGORY.map(category => {
+        category.section.map(section => {
+            if (pathname == `/shop/${category.title}/${section}`) {
+                title = `Shop / ${section}`;
+                background = {
+                    backgroundImage: "url(/beautifulwo3.jpeg)",
+                    backgroundRepeat: "no-repeat",
+                    backgroundSize: "90% 630px",
+                    backgroundColor: "#2b2a26",
+                }
+            }
+        })
+    })
+
+
 
     useEffect(() => {
         headerref.current.classList.add('onLoad');
@@ -154,7 +169,7 @@ const Header = () => {
     console.log("neww", neww)
 
     return (
-        <div className="header" style={background} ref={headerref}>
+        <div className="header" id="header" style={background} ref={headerref}>
             <Navbar carts={carts} />
             <Offcanvas carts={carts} />
             <h3>{title} '^_^'</h3>

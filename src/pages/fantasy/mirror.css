@@ -24,13 +24,11 @@
 }
 
 .mirrors li a {
-    width: 270px;
+    width: 100%;
 }
 
 .mirrors li a img {
     width: 100%;
-    filter: saturate(150%);
-    -webkit-filter: saturate(150%);
 }
 
 .mirrors li:hover {

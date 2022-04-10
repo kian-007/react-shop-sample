@@ -60,7 +60,6 @@ const Offcanvas = ({ carts }) => {
 
 
 
-
     return (
         <div className="offcanvas" id="ooff">
             <div id="mySidenav" className="sidenav">

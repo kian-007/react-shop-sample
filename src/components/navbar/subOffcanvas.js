@@ -9,12 +9,12 @@ const SubOffcanvas = () => {
     return (
         <ul className="subSideNav">
             {
-                categories.map(category => (
-                    <li>
+                categories.map((category, index) => (
+                    <li key={index}>
                         <Link to="#">{category.title}</Link>
                         <ul className="subCategory">
-                            {category.section.map((sec) => (
-                                <li><Link to={`shop/${category.title}/${sec}`}>{sec}</Link></li>
+                            {category.section.map((sec, index2) => (
+                                <li key={index2}><Link to={`shop/${category.title}/${sec}`}>{sec}</Link></li>
                             ))}
                         </ul>
                     </li>

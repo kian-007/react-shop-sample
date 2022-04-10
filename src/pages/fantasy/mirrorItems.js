@@ -39,7 +39,7 @@ const MirrorItems = ({ item }) => {
     }, [])
 
     return (
-        <li key={item.id} className="mirrorItems" ref={mirrorItemsRef}>
+        <li key={item.image} className="mirrorItems" ref={mirrorItemsRef}>
             <Link to={`/product/${item.id}`}>
                 <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
             </Link>
