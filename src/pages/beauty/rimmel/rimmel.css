@@ -23,6 +23,14 @@
     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
 }
 
+.rimmels li a {
+    width: 100%;
+}
+
+.rimmels li a img {
+    width: 100%;
+}
+
 .rimmels li:hover {
     color: #0077ff;
     box-shadow: rgb(38, 57, 77) 0px 22px 22px 0px;
@@ -31,6 +39,15 @@
 @media only screen and (max-width: 450px) {
     .rimmels li {
         width: 115px;
+    }
+    .placeholder {
+        display: none;
+    }
+    .rimmels li a {
+        width: 100%;
+    }
+    .rimmels li a img {
+        width: 100%;
     }
 }
 

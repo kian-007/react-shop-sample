@@ -14,17 +14,17 @@ const MirrorItems = ({ item }) => {
     const addCart_imgSrc = "../../add_circle3.png";
     const removeCart_imgSrc = "../../cart_remove.png";
     const themeValues = useContext(ThemeContext)
-    const {carts, dispatchCart} = useContext(CartContext)
+    const { carts, dispatchCart } = useContext(CartContext)
 
     const added = carts.includes(item.id)
-    
-    const handleAdd = () =>{
-        if(added){
+
+    const handleAdd = () => {
+        if (added) {
             dispatchCart({
                 type: 'REMOVE_FROM_CART',
                 id: item.id,
             })
-        }else{
+        } else {
             dispatchCart({
                 type: "ADD_TO_CART",
                 id: item.id,
@@ -40,23 +40,25 @@ const MirrorItems = ({ item }) => {
 
     return (
         <li key={item.id} className="mirrorItems" ref={mirrorItemsRef}>
-            <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
+            <Link to={`/product/${item.id}`}>
+                <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
+            </Link>
             <span>{item.price}</span>
-            <ButtonComponent handleClick={handleAdd} style={{color: themeValues.theme.color}} 
-            cl={added? "added" : ""}>
+            <ButtonComponent handleClick={handleAdd} style={{ color: themeValues.theme.color }}
+                cl={added ? "added" : ""}>
                 {added ? (
                     <>
                         <Image myid="myImg" imageSrc={removeCart_imgSrc} />
                         Remove from Cart
                     </>
-                ):(
+                ) : (
                     <>
                         <Image myid="myImg" imageSrc={addCart_imgSrc} />
                         Add to Cart
                     </>
                 )}
             </ButtonComponent>
-        </li>
+        </li >
     );
 }
 

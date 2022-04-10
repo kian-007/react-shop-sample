@@ -23,6 +23,16 @@
     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
 }
 
+.handCreams li a {
+    width: 270px;
+}
+
+.handCreams li a img {
+    width: 100%;
+    filter: saturate(150%);
+    -webkit-filter: saturate(150%);
+}
+
 .handCreams li:hover {
     color: #0077ff;
     box-shadow: rgb(38, 57, 77) 0px 22px 22px 0px;
@@ -32,6 +42,17 @@
     .handCreams li {
         width: 115px;
     }
+    .placeholder {
+        display: none;
+    }
+    .handCreams li a {
+        width: 100%;
+    }
+    .handCreams li a img {
+        width: 100%;
+        filter: saturate(150%);
+        -webkit-filter: saturate(150%);
+    }
 }
 
 .placeholder {
@@ -40,11 +61,7 @@
     flex-wrap: wrap;
 }
 
-@media only screen and (max-width: 450px) {
-    .placeholder {
-        display: none;
-    }
-}
+@media only screen and (max-width: 450px) {}
 
 
 /* .mirrorItems {

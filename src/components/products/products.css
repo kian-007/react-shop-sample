@@ -25,6 +25,8 @@
 
 .products a img {
     width: 100%;
+    filter: saturate(200%);
+    -webkit-filter: saturate(200%);
 }
 
 .products li:hover {
@@ -41,6 +43,8 @@
     }
     .products a img {
         width: 100%;
+        filter: saturate(200%);
+        -webkit-filter: saturate(200%);
     }
 }
 

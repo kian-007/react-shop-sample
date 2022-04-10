@@ -39,10 +39,10 @@
     width: 500px;
 }
 
-@media only screen and (max-width: 450px) {
+@media only screen and (max-width: 630px) {
     #singleImg {
         margin: 10px 10%;
-        width: 250px;
+        width: 80%;
     }
     .singleProduct {
         flex-direction: column;

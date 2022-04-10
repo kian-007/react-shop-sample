@@ -35,7 +35,9 @@ const RimmelItems = ({ item }) => {
 
     return (
         <li key={item.id} className="rimmelItems" ref={rimmelItemsRef}>
-            <Image myid="rimmelImage" imageSrc={`${PROJECT_URL}/images/beauty/${item.image}`} />
+            <Link to={`/product/${item.id}`}>
+                <Image myid="rimmelImage" imageSrc={`${PROJECT_URL}/images/beauty/${item.image}`} />
+            </Link>
             <ButtonComponent handleClick={handleAdd} style={{ color: themeValues.theme.color }}
                 cl={added ? "added" : ""}>
                 {added ? (

@@ -6,7 +6,7 @@ import { CartContext } from '../../../contexts/cartContext';
 import { ThemeContext } from '../../../contexts/themeContext';
 
 
-const BagItems = ({item}) => {
+const BagItems = ({ item }) => {
     const bagItemsRef = useRef(null)
 
     const addCart_imgSrc = "../../add_circle3.png";
@@ -36,7 +36,9 @@ const BagItems = ({item}) => {
 
     return (
         <li key={item.id} className="bagItems" ref={bagItemsRef}>
-            <Image myid="bagImage" imageSrc={`${PROJECT_URL}/images/beauty/${item.image}`} />
+            <Link to={`/product/${item.id}`}>
+                <Image myid="bagImage" imageSrc={`${PROJECT_URL}/images/beauty/${item.image}`} />
+            </Link>
             <ButtonComponent handleClick={handleAdd} style={{ color: themeValues.theme.color }}
                 cl={added ? "added" : ""}>
                 {added ? (

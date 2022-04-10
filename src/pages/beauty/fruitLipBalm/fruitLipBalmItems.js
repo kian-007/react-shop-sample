@@ -36,7 +36,9 @@ const FruitLipBalmItems = ({ item }) => {
 
     return (
         <li key={item.id} className="fruitLipBalmItems" ref={fruitLipBalmItemsRef}>
-            <Image myid="fruitLipBalmImage" imageSrc={`${PROJECT_URL}/images/beauty/${item.image}`} />
+            <Link to={`/product/${item.id}`}>
+                <Image myid="fruitLipBalmImage" imageSrc={`${PROJECT_URL}/images/beauty/${item.image}`} />
+            </Link>
             <ButtonComponent handleClick={handleAdd} style={{ color: themeValues.theme.color }}
                 cl={added ? "added" : ""}>
                 {added ? (

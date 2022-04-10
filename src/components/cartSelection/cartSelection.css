@@ -19,11 +19,11 @@
     box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 50px;
 }
 
-a {
+.cartselection li a {
     width: 180px;
 }
 
-a img {
+.cartselection li a img {
     width: 100%;
 }
 
@@ -37,10 +37,10 @@ a img {
     .cartselection li {
         width: 30%;
     }
-    a {
+    .cartselection li a {
         width: 100%;
     }
-    a img {
+    .cartselection li a img {
         width: 100%;
     }
 }

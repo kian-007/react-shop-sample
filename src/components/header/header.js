@@ -69,6 +69,7 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#bcb3ad",
+                
             }
             break;
         case '/':
@@ -78,6 +79,7 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#bcb3ad",
+                
             }
             break;
         case '/home':
@@ -87,6 +89,7 @@ const Header = () => {
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
                 backgroundColor: "#bcb3ad",
+                
             }
             break;
         case '/blog':
@@ -122,7 +125,9 @@ const Header = () => {
                 backgroundImage: "url(/beautifulwo3.jpeg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "90% 630px",
-                backgroundColor: "#2b2a26"
+                backgroundColor: "#2b2a26",
+                filter: "saturate(150%)",
+                webkitFilter: "saturate(150%)",
             }
             break;
     }
@@ -131,7 +136,7 @@ const Header = () => {
         headerref.current.classList.add('onLoad');
     }, [])
 
-    
+
 
     const neww = []
     useEffect(() => {
