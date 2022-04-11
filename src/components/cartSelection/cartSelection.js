@@ -50,8 +50,8 @@ const CartSelection = () => {
                 <li key={item.id}>
                     <div>
                         <h4>{item.name}</h4>
-                        <button className="RemoveShoppingCart" onClick={() => { handleRemoveShoppingCart(item.id) }} >
-                            <MdOutlineRemoveShoppingCart size="25px" />
+                        <button className="RemoveShoppingCartButton" onClick={() => { handleRemoveShoppingCart(item.id) }} >
+                            <MdOutlineRemoveShoppingCart className="RemoveShoppingCart" size="25px" />
                         </button>
                     </div>
                     <Link to={`/product/${item.id}`}>
