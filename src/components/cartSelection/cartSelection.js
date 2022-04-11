@@ -5,12 +5,13 @@ import './cartSelection.css';
 import { Link } from 'react-router-dom';
 import { PROJECT_URL } from '../../config/general';
 import { Image } from '../';
+import { MdOutlineRemoveShoppingCart } from 'react-icons/md';
 
 const CartSelection = () => {
     // const selections = useParams()
     // console.log("selections", selections)
-    const { carts } = useContext(CartContext)
-    const [newCarts, setNewCarts] = useState([])
+    const { carts, dispatchCart } = useContext(CartContext)
+    const [newSelection, setNewSelection] = useState([])
 
 
     let selection = []
@@ -32,13 +33,27 @@ const CartSelection = () => {
         }
     })
 
-   
+    useEffect(() => {
+        setNewSelection(selection)
+    },[selection])
+
+    const handleRemoveShoppingCart = (itemid) => {
+        dispatchCart({
+            type: 'REMOVE_FROM_CART',
+            id: itemid,
+        })
+    }
 
     return (
         <ul className="cartselection">
-            {selection.map((item) => (
+            {newSelection.map((item) => (
                 <li key={item.id}>
-                    <h4>{item.name}</h4>
+                    <div>
+                        <h4>{item.name}</h4>
+                        <button className="RemoveShoppingCart" onClick={() => { handleRemoveShoppingCart(item.id) }} >
+                            <MdOutlineRemoveShoppingCart size="25px" />
+                        </button>
+                    </div>
                     <Link to={`/product/${item.id}`}>
                         <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/${item.category}/${item.image}`} />
                     </Link>

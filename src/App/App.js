@@ -49,7 +49,6 @@ function App() {
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/cartselection" element={<CartSelection />} />
-              <Route key="alaki" path="/alaki" element={<Alaki/>} />
             </Routes>
           </Layout>
         </Router>

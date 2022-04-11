@@ -8,14 +8,6 @@ const CartReducer = (state, action) => {
                     action.id,
                 ]
             }
-        case 'FILL_THE_CART':
-            return {
-                ...state,
-                carts: [
-                    ...state.carts,
-                    state.data,
-                ]
-            }
         case 'REMOVE_FROM_CART':
             let newCarts = state.carts;
             newCarts.splice(

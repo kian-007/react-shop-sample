@@ -56,3 +56,18 @@
         display: none;
     }
 }
+
+.cartselection h4 {
+    display: inline;
+}
+
+.RemoveShoppingCart {
+    float: right;
+    border: none;
+    background-color: #fff;
+}
+
+.RemoveShoppingCart:hover {
+    color: red;
+    cursor: pointer;
+}
