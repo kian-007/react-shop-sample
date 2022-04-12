@@ -85,6 +85,19 @@
                     "image": "newbrush2.jpg"
                 }
             ]
+        },
+        "bhcosmeticbrush": {
+            "name": "bhcosmeticbrush",
+            "price": 250,
+            "items": [{
+                    "id": "fghl9l448e360-242f-j29s-b3f3-b7d51e1dj49vll",
+                    "image": "cobrush5.jpg"
+                },
+                {
+                    "id": "rtyt9t8e1hh85-242f-94jj-b3f3-b7d51e1jd93n55",
+                    "image": "cobrush2.jpg"
+                }
+            ]
         }
     }
 }]

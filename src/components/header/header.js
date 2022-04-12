@@ -14,7 +14,7 @@ const Header = () => {
     let { pathname } = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
     const { carts } = useContext(CartContext)
     let { added } = useContext(CartContext)
-    console.log("carts", carts)
+    // console.log("carts", carts)
     const headerref = useRef(null);
     const [refresh, setRefresh] = useState(0)
 
@@ -155,18 +155,42 @@ const Header = () => {
 
     const neww = []
     useEffect(() => {
-        if (carts.length > 0) {
+
+        if (carts.length >= 1) {
             neww.push.apply(neww, carts)
             localStorage.setItem('carts', JSON.stringify(neww))
             setRefresh(refresh + 1)
+
         } else {
             let storedData = localStorage.getItem('carts')
-            storedData = JSON.parse(storedData)
-            carts.push.apply(carts, storedData)
-            setRefresh(refresh + 1)
+            if (storedData) {
+                storedData = JSON.parse(storedData)
+
+                if (carts.length < 1) {
+                    // if(carts.length == 1) {
+                    //     neww.push.apply(neww, carts)
+                    //     localStorage.setItem('carts', JSON.stringify(neww))
+                    //     setRefresh(refresh + 1)
+                    // }
+
+                    if (carts.length == 0 && storedData.length > 1) {
+                        carts.push.apply(carts, storedData)
+                        setRefresh(refresh + 1)
+
+                    }
+                    else if (carts.length == 0 && storedData.length == 1) {
+                        carts.push.apply(carts, storedData)
+                        setRefresh(refresh + 1)
+
+                    } else {
+                        neww.push.apply(neww, carts)
+                        localStorage.setItem('carts', JSON.stringify(neww))
+                        setRefresh(refresh + 1)
+                    }
+                }
+            }
         }
     }, [carts, added, refresh])
-    console.log("neww", neww)
 
     return (
         <div className="header" id="header" style={background} ref={headerref}>

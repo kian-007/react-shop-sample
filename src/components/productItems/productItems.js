@@ -38,19 +38,20 @@ const ProductItems = ({ item }) => {
         productItemsRef.current.classList.add('visible')
     }, [])
 
-    const neww = []
-    useEffect(() => {
-        if (carts.length > 0) {
-            neww.push.apply(neww, carts)
-            localStorage.setItem('carts', JSON.stringify(neww))
-            // setRefresh(refresh + 1)
-        } else {
-            let storedData = localStorage.getItem('carts')
-            storedData = JSON.parse(storedData)
-            carts.push.apply(carts, storedData)
-            // setNeww(storedData)
-        }
-    }, [carts, added])
+
+    // const neww = []
+    // useEffect(() => {
+    //     if (carts.length > 0) {
+    //         neww.push.apply(neww, carts)
+    //         localStorage.setItem('carts', JSON.stringify(neww))
+    //         setRefresh(refresh + 1)
+    //     } else {
+    //         let storedData = localStorage.getItem('carts')
+    //         storedData = JSON.parse(storedData)
+    //         carts.push.apply(carts, storedData)
+    //         setRefresh(refresh + 1)
+    //     }
+    // }, [carts, added, refresh])
 
 
     return (

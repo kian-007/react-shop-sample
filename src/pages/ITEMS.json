@@ -318,6 +318,35 @@
                     "image": "abrush5.jpg"
                 }
             ]
+        },
+        "bhcosmeticbrush": {
+            "name": "bhcosmeticbrush",
+            "price": 250,
+            "items": [{
+                    "id": "sdft9t8e1ff85-242f-94jj-b3f3-b7d51e1jd93nmm",
+                    "image": "cobrush1.jpg"
+                },
+                {
+                    "id": "fghl9l448e360-242f-j29s-b3f3-b7d51e1dj49vll",
+                    "image": "cobrush5.jpg"
+                },
+                {
+                    "id": "rtyt9t8e1hh85-242f-94jj-b3f3-b7d51e1jd93n55",
+                    "image": "cobrush2.jpg"
+                },
+                {
+                    "id": "yuil9xxl8e360-242f-j29s-b3f3-b7d51e1dj49vjj",
+                    "image": "brushbh1.jpg"
+                },
+                {
+                    "id": "cvbm2z8aae477-242f-03jv-b3f3-b7d51e1dj39xee",
+                    "image": "cobrush3.jpg"
+                },
+                {
+                    "id": "asdm2zoo8e477-242f-03jv-b3f3-b7d51e1dj39xdd",
+                    "image": "cobrush4.jpg"
+                }
+            ]
         }
     }
 }]

@@ -14,6 +14,7 @@ export {default as LampLipGloss} from '../pages/beauty/lampLipGloss/lampLipGloss
 export {default as CapsulLipGloss} from '../pages/beauty/capsulLipGloss/capsulLipGloss'
 export {default as FruitLipBalm} from '../pages/beauty/fruitLipBalm/fruitLipBalm'
 export {default as FantasyBrush} from '../pages/beauty/brushes/fantasyBrush/fantasyBrush'
+export {default as BhCosmeticBrush} from '../pages/beauty/brushes/bhCosmeticBrush/bhCosmeticBrush'
 //components
 export {default as SingleProduct} from './singleProduct/singleProduct'
 export {default as Layout} from './layout/layout'
@@ -31,3 +32,4 @@ export {default as LampLipGlossItems} from '../pages/beauty/lampLipGloss/lampLip
 export {default as CapsulLipGlossItems} from '../pages/beauty/capsulLipGloss/capsulLipGlossItems'
 export {default as FruitLipBalmItems} from '../pages/beauty/fruitLipBalm/fruitLipBalmItems'
 export {default as FantasyBrushItems} from '../pages/beauty/brushes/fantasyBrush/fantasyBrushItems'
+export {default as BhCosmeticBrushItems} from '../pages/beauty/brushes/bhCosmeticBrush/bhCosmeticBrushItems'
