@@ -347,6 +347,35 @@
                     "image": "cobrush4.jpg"
                 }
             ]
+        },
+        "maskbrush": {
+            "name": "maskbrush",
+            "price": 25,
+            "items": [{
+                    "id": "sdft9d8t8e1ff85-242f-94jj-b3f3-b7d51e1jd93nmm",
+                    "image": "brushm3.jpg"
+                },
+                {
+                    "id": "fghl9l448b6e360-242f-j29s-b3f3-b7d51e1dj49vll",
+                    "image": "brushm6.jpg"
+                },
+                {
+                    "id": "rtyt9s9t8e1hh85-242f-94jj-b3f3-b7d51e1jd93n55",
+                    "image": "brushm7.jpg"
+                },
+                {
+                    "id": "yuil9xxl8e3a460-242f-j29s-b3f3-b7d51e1dj49vjj",
+                    "image": "brushm1.jpg"
+                },
+                {
+                    "id": "cvbm2b3z8aae477-242f-03jv-b3f3-b7d51e1dj39xee",
+                    "image": "brushm4.jpg"
+                },
+                {
+                    "id": "asdm2zoop58e477-242f-03jv-b3f3-b7d51e1dj39xdd",
+                    "image": "brushm5.jpg"
+                }
+            ]
         }
     }
 }]

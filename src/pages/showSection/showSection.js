@@ -1,6 +1,6 @@
 import React from 'react';
 import { useParams } from 'react-router-dom';
-import { Error404, Mirror, HandCream, FaceBrush, Bag, Rimmel, LampLipGloss, CapsulLipGloss, FruitLipBalm, FantasyBrush, BhCosmeticBrush } from '../../components'
+import { Error404, Mirror, HandCream, FaceBrush, Bag, Rimmel, LampLipGloss, CapsulLipGloss, FruitLipBalm, FantasyBrush, BhCosmeticBrush, MaskBrush } from '../../components'
 
 
 const ShowSection = () => {
@@ -47,6 +47,10 @@ const ShowSection = () => {
 
             {section === "BhCosmetic_Brush" ? (
                 <BhCosmeticBrush />
+            ) : ""}
+
+            {section === "Mask Brush" ? (
+                <MaskBrush />
             ) : ""}
         </div>
     );
