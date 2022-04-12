@@ -98,6 +98,14 @@
                     "image": "cobrush2.jpg"
                 }
             ]
+        },
+        "maskbrush": {
+            "name": "maskbrush",
+            "price": 25,
+            "items": [{
+                "id": "rtyt9s9t8e1hh85-242f-94jj-b3f3-b7d51e1jd93n55",
+                "image": "brushm7.jpg"
+            }]
         }
     }
 }]
