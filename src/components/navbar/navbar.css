@@ -12,6 +12,11 @@
     display: flex;
 }
 
+#navbarcontent li.MainNavActive a button {
+    color: #111111;
+    font-weight: bold;
+}
+
 .navbar ul {
     list-style-type: none;
     display: inline;
@@ -76,10 +81,16 @@
     transition: color .3s;
 }
 
-.navbar .subNav a:hover {
+.navbar .subNav li a:hover {
     color: purple;
     font-weight: bolder;
     box-shadow: 3px 10px 10px -7px purple;
+}
+
+.navbar .subNav li.SubNavActive a {
+    color: #111;
+    font-weight: bold;
+    border-left: 3px solid purple;
 }
 
 @media only screen and (max-width: 450px) {

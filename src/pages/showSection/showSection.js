@@ -37,11 +37,11 @@ const ShowSection = () => {
                 <CapsulLipGloss />
             ) : ""}
 
-            {section === "Fruit LipBalm" ? (
+            {section === "Fruit_LipBalm" ? (
                 <FruitLipBalm />
             ) : ""}
 
-            {section === "Fantasy Brush" ? (
+            {section === "Fantasy_Brush" ? (
                 <FantasyBrush />
             ) : ""}
 
@@ -49,7 +49,7 @@ const ShowSection = () => {
                 <BhCosmeticBrush />
             ) : ""}
 
-            {section === "Mask Brush" ? (
+            {section === "Mask_Brush" ? (
                 <MaskBrush />
             ) : ""}
         </div>

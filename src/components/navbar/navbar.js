@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import './navbar.css';
 import { Link } from 'react-router-dom';
 import CATEGORIES from './CATEGORYS.json';
@@ -9,6 +10,8 @@ import $ from 'jquery';
 const Navbar = ({ carts }) => {
     const categories = CATEGORIES;
     const [load, setLoad] = useState()
+    const location = useLocation();
+
 
     useEffect(() => {
         $('#shopbtn').on('mouseover', function () {
@@ -40,20 +43,25 @@ const Navbar = ({ carts }) => {
 
     let data = 0;
     data = carts.length;
-    
+
     useEffect(() => {
         setLoad(data)
-    },[data, carts])
+    }, [data, carts])
+
+    useEffect(() => {
+        console.log("location", location)
+    },[])
+
 
     return (
         <div className="navbar" id="nav">
             <ul id="navbarcontent">
-                <li>
+                <li className={location.pathname === '/home' && 'MainNavActive'}>
                     <Link to="/home">
                         <button>Home</button>
                     </Link>
                 </li>
-                <li id="shopbtn">
+                <li id="shopbtn" className={location.pathname === '/shop' && 'MainNavActive'}>
                     <Link to="/shop">
                         <button>Shop
                             {/* {<MdOutlineExpandMore/>} */}
@@ -65,7 +73,9 @@ const Navbar = ({ carts }) => {
                                 <ul className="subNav mySubNav" id={category.title}>
                                     <button id={`${category.title}Btn`}>{category.title}</button>
                                     {category.section.map((sec, index2) => (
-                                        <li key={index2}><Link to={`shop/${category.title}/${sec}`} >{sec}</Link></li>
+                                        <li className={location.pathname === `/shop/${category.title}/${sec}` && 'SubNavActive'} key={index2}>
+                                            <Link to={`shop/${category.title}/${sec}`}>{sec}</Link>
+                                        </li>
                                     ))}
                                 </ul>
                             </li>
@@ -74,17 +84,17 @@ const Navbar = ({ carts }) => {
 
                     </ul>
                 </li>
-                <li>
+                <li className={location.pathname === '/blog' && 'MainNavActive'}>
                     <Link to="/blog">
                         <button>Blog</button>
                     </Link>
                 </li>
-                <li>
+                <li className={location.pathname === '/about' && 'MainNavActive'}>
                     <Link to="/about">
                         <button>About</button>
                     </Link>
                 </li>
-                <li>
+                <li className={location.pathname === '/contact' && 'MainNavActive'}>
                     <Link to="/contact">
                         <button>Contact</button>
                     </Link>
