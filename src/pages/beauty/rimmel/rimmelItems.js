@@ -12,8 +12,9 @@ const RimmelItems = ({ item }) => {
     const removeCart_imgSrc = "../../cart_remove.png";
     const themeValues = useContext(ThemeContext)
     const { carts, dispatchCart } = useContext(CartContext)
+    let { added} = useContext(CartContext)
 
-    const added = carts.includes(item.id)
+    added = carts.includes(item.id)
 
     const handleAdd = () => {
         if (added) {
