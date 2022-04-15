@@ -123,9 +123,9 @@ const Header = () => {
             }
             break;
         default:
-            title = 'Shop'
+            title = 'Home'
             background = {
-                backgroundImage: "url(/super.jpg)",
+                backgroundImage: "url(/model.jpg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundColor: "#2b2a26",
