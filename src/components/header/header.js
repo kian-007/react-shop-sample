@@ -24,7 +24,7 @@ const Header = () => {
     function scrollFunction() {
         if (document.body.scrollTop > 70 || document.documentElement.scrollTop > 70) {
             document.getElementById("nav").style.position = "fixed";
-            document.getElementById("header").style.borderRadius = "85px 85px 0px 0px";
+            // document.getElementById("header").style.borderRadius = "85px 85px 0px 0px";
             document.getElementById("nav").style.padding = "0px 600px";
             document.getElementById("nav").style.paddingTop = "10px";
             document.getElementById("nav").style.paddingBottom = "0px";
@@ -34,12 +34,12 @@ const Header = () => {
             document.getElementById("nav").style.boxShadow = "5px 5px 20px -7px #999";
         }
         else {
-            document.getElementById("header").style.borderRadius = "0px";
+            // document.getElementById("header").style.borderRadius = "0px";
             document.getElementById("nav").style.position = "relative";
             document.getElementById("nav").style.padding = "0px 0px";
             document.getElementById("nav").style.margin = "30px";
             document.getElementById("nav").style.width = "auto";
-            document.getElementById("navbarcontent").style.justifyContent = "flex-start";
+            // document.getElementById("navbarcontent").style.justifyContent = "flex-start";
         }
     }
 
