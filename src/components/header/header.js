@@ -68,7 +68,7 @@ const Header = () => {
         case '':
             title = 'KikiCutest \\ Home'
             background = {
-                backgroundImage: "url(/beautifulwo.png)",
+                backgroundImage: "url(/model.jpg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundColor: "#bcb3ad",
@@ -78,7 +78,7 @@ const Header = () => {
         case '/':
             title = 'KikiCutest \\ Home'
             background = {
-                backgroundImage: "url(/beautifulwo.png)",
+                backgroundImage: "url(/model.jpg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundColor: "#bcb3ad",
@@ -88,7 +88,7 @@ const Header = () => {
         case '/home':
             title = 'KikiCutest \\ Home'
             background = {
-                backgroundImage: "url(/beautifulwo.png)",
+                backgroundImage: "url(/model.jpg)",
                 backgroundRepeat: "no-repeat",
                 backgroundSize: "cover",
                 backgroundColor: "#bcb3ad",

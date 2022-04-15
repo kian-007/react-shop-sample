@@ -21,6 +21,8 @@ const Mirror = () => {
         console.log("posts: ", posts)
     }, [posts])
 
+
+
     const calculatePagesCount = () => {
         if (posts.length % 7 > 0) {
             return parseInt(posts.length / 7 + 1);
@@ -29,15 +31,21 @@ const Mirror = () => {
         }
     }
 
+
+
     useEffect(() => {
         setPagesCount(calculatePagesCount());
         console.log("pagescount", pagesCount)
     }, [posts])
 
 
+
+
     const handleClickOnPages = useCallback((activePageNumber) => {
         setActivePageNumber(activePageNumber);
     }, [])
+
+    
 
     return (
         <div className="container">
