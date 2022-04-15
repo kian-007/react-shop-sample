@@ -15,7 +15,7 @@ const MirrorItems = ({ item }) => {
     const removeCart_imgSrc = "../../cart_remove.png";
     const themeValues = useContext(ThemeContext)
     const { carts, dispatchCart } = useContext(CartContext)
-    let { added} = useContext(CartContext)
+    let { added } = useContext(CartContext)
 
     added = carts.includes(item.id)
 
@@ -40,6 +40,8 @@ const MirrorItems = ({ item }) => {
     }, [])
 
     return (
+
+
         <li key={item.image} className="mirrorItems" ref={mirrorItemsRef}>
             <Link to={`/product/${item.id}`}>
                 <Image myid="mirrorImage" imageSrc={`${PROJECT_URL}/images/fantasy/${item.image}`} />
@@ -60,6 +62,10 @@ const MirrorItems = ({ item }) => {
                 )}
             </ButtonComponent>
         </li >
+
+
+
+
     );
 }
 

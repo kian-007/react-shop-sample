@@ -58,11 +58,28 @@
     flex-wrap: wrap;
 }
 
-
-/* .mirrorItems {
+.mirrorItems {
     opacity: 0;
 }
 
 .mirrorItems.visible {
     opacity: 1;
-} */
+}
+
+.Button.added {
+    background-color: rgb(1, 245, 172);
+}
+
+.Button.added:hover {
+    background: rgb(1, 245, 172);
+}
+
+.MainMirror .pagination {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.MainMirror .pagination button {
+    margin: 0 5px;
+}

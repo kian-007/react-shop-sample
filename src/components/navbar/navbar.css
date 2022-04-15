@@ -114,6 +114,7 @@
     width: auto;
     /* overflow: hidden; */
     max-height: 285px;
+    box-shadow: 3px 3px 7px -1px #aaa;
 }
 
 .cart {
