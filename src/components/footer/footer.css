@@ -7,7 +7,7 @@
     margin-bottom: 0;
     clear: both;
     height: 30px;
-    overflow: auto;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -36,8 +36,9 @@
     height: 80%;
 }
 
-.footer theme {
+.footer .theme {
     display: flex;
+    direction: row;
 }
 
 .footer button:hover {
