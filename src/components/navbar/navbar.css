@@ -12,8 +12,12 @@
     display: flex;
 }
 
+#navbarcontent li a button {
+    color: var(--black);
+}
+
 #navbarcontent li.MainNavActive a button {
-    color: #111111;
+    color: #111;
     font-weight: bold;
 }
 

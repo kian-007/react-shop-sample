@@ -25,6 +25,7 @@
 
 .capsulLipGlosses li a {
     width: 270px;
+    flex-grow: 2;
 }
 
 .capsulLipGlosses li a img {

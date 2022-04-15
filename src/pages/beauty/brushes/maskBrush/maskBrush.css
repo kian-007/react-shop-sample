@@ -25,6 +25,7 @@
 
 .MaskBrushes li a {
     width: 100%;
+    flex-grow: 2;
 }
 
 .MaskBrushes li a img {

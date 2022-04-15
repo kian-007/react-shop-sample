@@ -25,6 +25,7 @@
 
 .mirrors li a {
     width: 100%;
+    flex-grow: 2;
 }
 
 .mirrors li a img {

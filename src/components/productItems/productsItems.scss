@@ -8,8 +8,7 @@
 
 .Button.added {
     background-color: $added-background-color;
-    // &:hover {
-    //     border: 5px solid rgb(255, 255, 70);
-    //     padding: 6px;
-    // }
+    &:hover {
+        background: $added-background-color;
+    }
 }

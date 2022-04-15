@@ -25,6 +25,7 @@
 
 .fantasyBrushes li a {
     width: 100%;
+    flex-grow: 2;
 }
 
 .fantasyBrushes li a img {

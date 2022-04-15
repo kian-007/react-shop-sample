@@ -25,6 +25,7 @@
 
 .lampLipGlosses li a {
     width: 100%;
+    flex-grow: 2;
 }
 
 .lampLipGlosses li a img {

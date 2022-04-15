@@ -48,9 +48,7 @@ const Navbar = ({ carts }) => {
         setLoad(data)
     }, [data, carts])
 
-    useEffect(() => {
-        console.log("location", location)
-    },[])
+    
 
 
     return (
@@ -58,12 +56,12 @@ const Navbar = ({ carts }) => {
             <ul id="navbarcontent">
                 <li className={location.pathname === '/home' && 'MainNavActive'}>
                     <Link to="/home">
-                        <button>Home</button>
+                        <button>HOME</button>
                     </Link>
                 </li>
                 <li id="shopbtn" className={location.pathname === '/shop' && 'MainNavActive'}>
                     <Link to="/shop">
-                        <button>Shop
+                        <button>SHOP
                             {/* {<MdOutlineExpandMore/>} */}
                         </button>
                     </Link>
@@ -86,17 +84,17 @@ const Navbar = ({ carts }) => {
                 </li>
                 <li className={location.pathname === '/blog' && 'MainNavActive'}>
                     <Link to="/blog">
-                        <button>Blog</button>
+                        <button>BLOG</button>
                     </Link>
                 </li>
                 <li className={location.pathname === '/about' && 'MainNavActive'}>
                     <Link to="/about">
-                        <button>About</button>
+                        <button>ABOUT</button>
                     </Link>
                 </li>
                 <li className={location.pathname === '/contact' && 'MainNavActive'}>
                     <Link to="/contact">
-                        <button>Contact</button>
+                        <button>CONTACT</button>
                     </Link>
                 </li>
                 <li>

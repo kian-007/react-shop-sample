@@ -25,6 +25,7 @@
 
 .rimmels li a {
     width: 100%;
+    flex-grow: 2;
 }
 
 .rimmels li a img {

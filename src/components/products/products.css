@@ -21,6 +21,7 @@
 
 .products a {
     width: 270px;
+    flex-grow: 2;
 }
 
 .products a img {

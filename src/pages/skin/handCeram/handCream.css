@@ -25,6 +25,7 @@
 
 .handCreams li a {
     width: 270px;
+    flex-grow: 2;
 }
 
 .handCreams li a img {

@@ -13,3 +13,8 @@ code {
     monospace; */
     font-family: 'Roboto', sans-serif;
 }
+
+:root {
+    --black: #333;
+    --primary: #48dbfb;
+}
