@@ -36,8 +36,12 @@
     background-color: rgba(0, 0, 0, 0.5);
 } */
 
-.active button {
+.blog .active button {
     background-color: #3fa;
+}
+
+.blog .active button:hover {
+    background: #3fa;
 }
 
 .blog .blogItem {

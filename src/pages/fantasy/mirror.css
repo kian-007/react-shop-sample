@@ -66,20 +66,24 @@
     opacity: 1;
 }
 
-.Button.added {
-    background-color: rgb(1, 245, 172);
-}
-
-.Button.added:hover {
-    background: rgb(1, 245, 172);
-}
-
 .MainMirror .pagination {
     display: flex;
     justify-content: center;
     list-style-type: none;
 }
 
+.MainMirror .pagination li {
+    padding-right: 15px;
+}
+
 .MainMirror .pagination button {
-    margin: 0 5px;
+    margin: 0 3px;
+}
+
+.MainMirror .active button {
+    background-color: #3fa;
+}
+
+.MainMirror .active button:hover {
+    background: #3fa;
 }
