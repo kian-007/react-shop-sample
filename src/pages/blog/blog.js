@@ -21,7 +21,6 @@ const Blog = () => {
     useEffect(() => {
         loadPosts();
     }, [])
-    console.log('posts', posts);
     useEffect(() => {
         setPagesCount(calculatePagesCount());
     }, [posts])
@@ -38,8 +37,6 @@ const Blog = () => {
         setActivePageNumber(activePageNumber);
     }, [])
     
-    console.log('active', activePageNumber)
-    console.log('pagesCount', pagesCount)
 
     return (
         <div className="blog container">

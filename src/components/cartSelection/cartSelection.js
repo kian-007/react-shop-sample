@@ -9,7 +9,6 @@ import { MdOutlineRemoveShoppingCart } from 'react-icons/md';
 
 const CartSelection = () => {
     // const selections = useParams()
-    // console.log("selections", selections)
     const { carts, dispatchCart } = useContext(CartContext)
     const [newSelection, setNewSelection] = useState([])
 
@@ -25,7 +24,6 @@ const CartSelection = () => {
                             value4['price'] = value3['price']
                             value4['category'] = category
                             selection.push(value4)
-                            // console.log("selection: ", selection)
                         }
                     }
                 }

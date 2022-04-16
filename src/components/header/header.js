@@ -10,11 +10,9 @@ import CATEGORY from '../navbar/CATEGORYS.json';
 
 const Header = () => {
     // let location = useLocation();
-    // console.log("location", location);
     let { pathname } = useLocation();     /* faqat pathname ro migirim na chizay bishtar */
     const { carts } = useContext(CartContext)
     let { added } = useContext(CartContext)
-    // console.log("carts", carts)
     const headerref = useRef(null);
     const [refresh, setRefresh] = useState(0)
 

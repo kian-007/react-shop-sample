@@ -4,7 +4,6 @@ import ITEMS from '../ITEMS.json'
 
 const Error404 = () => {
     const { section } = useParams()
-    console.log("section: ", section)
 
     
 

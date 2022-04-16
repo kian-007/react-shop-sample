@@ -23,7 +23,6 @@ const SingleProduct = () => {
                         value4['price'] = value3['price']
                         value4['category'] = category
                         product.push(value4)
-                        console.log("pro:", product);
                     }
                 }
             }

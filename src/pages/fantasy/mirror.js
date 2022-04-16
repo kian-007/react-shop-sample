@@ -18,7 +18,6 @@ const Mirror = () => {
             test = category.fantasy.mirror.items
             setPosts(test)
         })
-        console.log("posts: ", posts)
     }, [posts])
 
 
@@ -35,7 +34,6 @@ const Mirror = () => {
 
     useEffect(() => {
         setPagesCount(calculatePagesCount());
-        console.log("pagescount", pagesCount)
     }, [posts])
 
 
