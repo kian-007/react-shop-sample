@@ -53,5 +53,6 @@
     },
     "devDependencies": {
         "sass": "^1.49.8"
-    }
+    },
+    "homepage": "https://kian-007.github.io/react-shop-sample"
 }
